@@ -27,176 +27,186 @@
 @font-face{font-family:"Unbounded Variable";font-weight:200 900;font-display:swap;src:url(data:font/woff2;base64,d09GMgABAAAAAAUQABQAAAAACdwAAASkAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG3ocMD9IVkFSSD9NVkFSRgZgP1NUQVSBECcqAEQvZBEICoEogUIwglABNgIkAxALCgAEIAWFTgcgDAcbkggRFaTpEvxIsG1Ur09h00aa7NwHz9P/pp07M5BncSpGRVW/15VVB7JeN1Ih8o7W9Uhl4hnp1QDuHh0AV2ur/4hN5zozi9p0QqM1t+iVatJEQ6NEQjJJoqHYdEhkEu1TJ4SAbcu8BdFrDXEiISIRPcZuggAONWiG7tSl1yBCE5cvmEVo1vhFcwhhAP6JqpmTF8zBgrsCg42F0DUVYKEoTiegHJUQFAAAgkJQKEDIKwn0a1GHHKaH/QwsQSoEtOOXJoCHAKURVIQIAO1oBxpQgFyteqNKkcsIBqUEAcBCUXrhogVzAVk2beoiX5oalrTzAxiVkH1wddQONQzoOYiMoYEMAhIaULx4n/Z9IEK5cm/py74L5p6EAQFQTdQ9oBwaQbAQIIQFlEYtnTptkRggg9JUoxmd6McopiEAEuBbkBJBqRVfqGQfqI8sCUsSQLYa1u5YkavLsT296QIEK0KEC1wAwPspu2GJE6V/qjLl4WxYzfu6HyhAAyE0AoQw1AMsLBRQjnPl3vJ9wQCti/6E830R1gmQgUIIYWFtoIJvQfZBqkzESAC06iBILZAU20SxQBIgNhzG7WxhMuKCLgfigdf/F8T3SQfAAGABGmgODAEADAAAoOsbM35HPC7r3/wlZ+jQnBxZH3d2RMs5OTk57s5YjHWv/RgdNCgajbAu5u7MqehGo9EpkskKyeTj1MkHm/eZ3L76S/lR2f7u+Kxhad1b1Gk8oeO48RO7LVlvOg6ceqD5hAl7m/Ue16bGv8kp4e7OqKyOTp+KUr7x9M4TJs/vfHqD6Tx8+onmBcU6t+zc8LVj7KEAIICggDAGgAoAeBTnaDsirFN4BBACwDqKrN+4jsu1AR1fVrwMaJF4ZryBPz3dlifZlYanJc5/8UWqZ54/vnf5vyL3999XHj+//NNX4/9JuNWq/X/+yl1jLl/uG3FjfTOlSCZyk4V+fm7Cd0rUJ04xEQqX+NpoFbDS0+2CxLVfiuPm23KUCj58GExPJtM3tshynt8m/mtX7+VnXPhi+I3sxhMn3brz3C0SrtO8yLVrWyvbrT9k/PiWWfc++Lhp49rhp0/r1Lk2osr6Zvn5uKFMx+hgdra+F3+F+P4qKPCVSQZIJk3Fzx9fv/HQhGoMoCeqojUF+bklSuRec5xrG0EAeXPx+aHn645Nb5VraX0D4HzbPZsALoyq2L/wp8JLwc/MYSCIAkDgYweCf4OR/0EfBJQa3ZlBYkMnBnovNRDAcJYU+hFEpo5CgAy+RiPGBl4BCYQsXgFFGhHQNOFnMFQQAwGGSBVnUKesEhODJ2ckJEBIXoAgjnwCKaQRAQtPvgWbDImCgyVXwCVL7rynhyOFdFQlaZd7jluCJEgS7F0Eh/ibVPEf/WGdJz76lTCqSjfJCyDcskwLi+cdzzip+nK/JFKJniROiHASlwVfRfci8zi3bLlThZ9c5HShydnL0bLWbBe21TLqgsgRLef2cnZCnAEYNq/iDI1rbwJncpLB+WbWKu3gUyVTN/+PhIkTOk9q1pYa+sztQnjhU+RV0U7CI/c4m//P7U52xT2O+9ovGAL4p5CG9PfE3/ya2Q0A) format("woff2");unicode-range:U+20B4}
 :root{
   /* кольори зняті з логотипа */
-  --night:#020f3a;--navy:#0a2a5e;--steel:#4c678c;--silver:#b3bccd;--ice:#f7fafd;--ice-2:#e3eaf4;
-  --coal:#1e282f;--coal-2:#54616d;--blue:#0091e5;--deep:#0b4fd6;--neon:#22eeff;--gold:#ffd27a;
-  --on:#f2f8ff;--on-2:#b4c8e4;--glass:rgba(22,60,120,.94);--glass-2:rgba(2,15,54,.96);--bad:#ffd27a;--warn:#a34800;
+  --night:#020f3a;--navy:#0a2a5e;--ice:#f7fafd;--ice-2:#e3eaf4;--coal:#1a242c;--coal-2:#36424e;--rule:#cbd6e4;
+  --blue:#0091e5;--deep:#0b4fd6;--neon:#22eeff;--gold:#ffd27a;--on:#f4f9ff;--on-2:#dbe7f8;
+  --glass:rgba(22,60,120,.94);--glass-2:rgba(2,15,54,.96);--warn:#a34800;
   --num:"Unbounded Variable","Onest Variable",system-ui,sans-serif;
-  --txt:"Onest Variable",-apple-system,"Segoe UI",Roboto,sans-serif;
-  --key:clamp(36px,5.7vh,50px);
+  --txt:"Onest Variable",-apple-system,"Segoe UI",Roboto,sans-serif;--gap:8px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html,body{height:100%;margin:0;overflow:hidden;background:var(--night)}
-body{color:var(--on);font:400 16px/1.35 var(--txt);font-feature-settings:"tnum"}
-body::before{content:"";position:fixed;inset:0;background:linear-gradient(145deg,#8294b0 0,#4c678c 20%,#1d4376 46%,#0a2459 68%,var(--night) 100%)}
+body{color:var(--on);font:400 17px/1.3 var(--txt);font-feature-settings:"tnum"}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(150deg,#52698a 0,#38557f 16%,#1b3f72 40%,#0a2459 66%,var(--night) 100%)}
 button,input,textarea{font:inherit;color:inherit}
 button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+button:disabled{opacity:.4}
 :focus-visible{outline:2px solid var(--neon);outline-offset:2px}
 #sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 .sent #sky{z-index:5}
+#app{position:relative;height:var(--h,100dvh);max-width:500px;margin:0 auto;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:var(--gap)}
 
-#app{position:relative;height:var(--h,100dvh);max-width:500px;margin:0 auto;display:flex;flex-direction:column}
-#desk{flex:1;min-height:84px;overflow-y:auto;overscroll-behavior:contain;margin:0 12px;padding-bottom:12px;border-radius:20px 20px 0 0;scrollbar-width:none;scroll-padding:98px 0 26px;
-  -webkit-mask:linear-gradient(#000 calc(100% - 14px),#0000);mask:linear-gradient(#000 calc(100% - 14px),#0000)}
-#desk::-webkit-scrollbar{display:none}
+/* шапка: хто і скільки сторінок */
+#head{flex:none;display:flex;align-items:center;gap:12px;min-height:50px}
+.ring{position:relative;width:48px;height:48px;flex:none;display:grid;place-items:center;font:700 20px/1 var(--num);letter-spacing:-.04em}
+.ring svg{position:absolute;inset:-5px;width:58px;height:58px;overflow:visible}
+.ring circle{fill:none;stroke-width:7;transition:stroke-dasharray .35s cubic-bezier(.3,.7,.3,1)}
+#head img{width:48px;height:48px;border-radius:14px;flex:none;display:block}
+#who{flex:1;min-width:0;text-align:left;border-radius:10px;padding:2px 4px}
+#who b,#who span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#who b{font-weight:600;font-size:20px;line-height:1.2}
+#who span{font-size:16px;color:var(--on-2)}
+.pill{flex:none;min-height:44px;padding:0 14px;border-radius:12px;font-weight:600;background:rgba(34,238,255,.13);box-shadow:inset 0 0 0 1.5px var(--neon)}
 
-/* гірлянда: кожна лампочка загоряється, коли частина замовлення готова */
-#garland{display:none}
-.fest #garland{display:block;width:100%;height:46px;flex:none;overflow:visible;position:relative;z-index:2;margin-bottom:-9px;pointer-events:none}
-#garland path{fill:none;stroke:#0b1c3f;stroke-width:1.6}
-#garland .cap{fill:#0b1c3f}
+/* кроки: під гірляндою, лампочка яскрава, коли крок готовий */
+#nav{flex:none;position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:0 -8px}
+#nav button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:0 0 5px;font-size:15px;line-height:1.2;color:var(--on-2);border-radius:10px}
+#nav button[aria-current=true]{color:#fff;font-weight:600}
+#nav button[aria-current=true]::after{content:"";position:absolute;bottom:0;left:22%;right:22%;height:3px;border-radius:2px;background:var(--neon);box-shadow:0 0 8px var(--neon)}
+.dot{width:10px;height:10px;margin:4px 0 2px;border-radius:50%;box-shadow:inset 0 0 0 2px #9fb6d6}
+.done .dot{background:var(--neon);box-shadow:0 0 8px var(--neon)}
+#wire{display:none}
+.fest #wire{display:block;position:absolute;left:-12px;right:-12px;top:0;width:calc(100% + 24px);height:16px;overflow:visible;pointer-events:none}
+#wire path{fill:none;stroke:#081838;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.fest .dot{width:36px;height:30px;margin:0 0 -3px;border-radius:0;box-shadow:none;position:relative;background:none}
+.dot i{display:none}
+.fest .dot i{display:block;position:absolute;inset:-4px 0 -2px;background:radial-gradient(closest-side,var(--c),transparent);opacity:var(--halo)}
+.dot svg{display:none}
+.fest .dot svg{display:block;position:absolute;left:11px;top:4px;width:14px;height:22px;fill:var(--c);opacity:var(--lamp)}
+.dot svg rect{fill:#081838}
 
-/* аркуш замовлення: крижане срібло логотипа, знизу бурульки */
-#ticket{color:var(--coal);background:linear-gradient(150deg,#fff 0,var(--ice) 40%,var(--ice-2) 100%);border-radius:20px;padding:12px 0 10px;min-height:0}
-#desk{margin-top:10px}
-.fest #ticket{border-radius:20px 20px 3px 3px;padding-top:18px}
-.fest #desk{margin-top:0}
-.ice{display:none}
-.fest .ice{display:block;height:20px;margin-top:-1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='126' height='20'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop stop-color='%23e3eaf4'/%3E%3Cstop offset='1' stop-color='%2374dcf7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M0 0H126V3Q121.8 3 121.0 10Q120.2 3 116 3Q111.4 3 110.5 7Q109.6 3 105 3Q101.6 3 101.0 19Q100.4 3 97 3Q93.6 3 93.0 13Q92.4 3 89 3Q85.6 3 85.0 19Q84.4 3 81 3Q77.2 3 76.5 7Q75.8 3 72 3Q68.6 3 68.0 16Q67.4 3 64 3Q59.4 3 58.5 7Q57.6 3 53 3Q49.2 3 48.5 7Q47.8 3 44 3Q39.4 3 38.5 7Q37.6 3 33 3Q29.6 3 29.0 10Q28.4 3 25 3Q21.6 3 21.0 19Q20.4 3 17 3Q12.4 3 11.5 7Q10.6 3 6 3Q3.5 3 3.0 7Q2.5 3 0 3z'/%3E%3C/svg%3E") top left/126px 20px repeat-x}
-.head{display:flex;align-items:center;gap:12px;padding:0 14px 10px}
-.head img{width:48px;height:48px;border-radius:14px;flex:none;display:block}
-#restore{color:var(--navy);font-weight:500;font-size:14px;line-height:1.15;padding:8px 12px;border-radius:12px;background:#d3deed;flex:none;max-width:116px}
-.line{display:flex;align-items:baseline;justify-content:space-between;gap:12px;width:100%;text-align:left;position:relative}
-.line .k{color:var(--coal-2);flex:none}
-.line .v{font:600 18px/1.25 var(--num);letter-spacing:-.02em;min-width:0;overflow-wrap:anywhere}
-.line .v small{display:block;font:400 13px/1.3 var(--txt);letter-spacing:0;color:var(--coal-2)}
-.line.empty .v{font:400 16px/1.35 var(--txt);letter-spacing:0;color:#64748a}
-.line:focus-visible{outline-offset:-3px;outline-color:var(--blue)}
-.line.who{display:block;flex:1;min-width:0;padding:5px 10px;margin:0 -4px 0 -6px;border-radius:14px;min-height:48px}
-.line.who .v{display:block;font-size:20px;line-height:1.2}
-.line.who.empty .v{font:500 20px/1.9 var(--txt)}
-.line[aria-current=true]{background:#cfeefb;box-shadow:inset 0 0 0 2px var(--blue)}
-
-/* скільки сторінок: головне число замовлення */
-.count{position:sticky;top:8px;z-index:1;display:flex;align-items:center;gap:12px;margin:0 10px;padding:9px 12px 9px 10px;border-radius:16px;color:var(--on);background:linear-gradient(115deg,#123f7c,var(--night) 78%);overflow:hidden}
-.ring{position:relative;width:66px;height:66px;flex:none;display:grid;place-items:center;font:700 25px/1 var(--num);letter-spacing:-.04em}
-.ring.long{font-size:19px}
-.ring svg{position:absolute;inset:-7px;width:80px;height:80px;overflow:visible}
-.ring circle{fill:none;stroke-width:7;stroke-linecap:butt;transition:stroke-dasharray .35s cubic-bezier(.3,.7,.3,1)}
-.count .t{flex:1;min-width:0}
-.count .t b{display:block;font-weight:600;font-size:18px;line-height:1.2}
-.count .t span{font-size:14px;color:var(--on-2);line-height:1.3;display:block}
-.count .t span.done{color:var(--neon)}
-.count .t .nick{display:none;color:var(--on);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.scrolled .count .t .nick{display:block}
-#more{flex:none;min-height:44px;padding:0 14px;border-radius:12px;font-weight:600;color:var(--on);background:rgba(34,238,255,.13);box-shadow:inset 0 0 0 1.5px var(--neon)}
-#more:active{background:rgba(34,238,255,.3)}
-.pages{padding:6px 10px 2px}
-.pg{position:relative}
-.drop{position:absolute;right:0;top:0;bottom:0;width:42px;border-radius:12px;color:#5b6d85;display:grid;place-items:center}
-.drop svg{width:18px;height:18px}
-.drop:active{color:#fff;background:#b3261e}
-.drop:focus-visible{outline-offset:-3px;outline-color:var(--blue)}
-.line.sub{align-items:center;gap:10px;padding:6px 44px 6px 8px;min-height:44px;border-radius:12px}
-.pg+.pg .line.sub::after{content:"";position:absolute;left:44px;right:8px;top:0;height:1px;background:#d3dce8}
-.pg .line.sub[aria-current=true]::after,.pg.on+.pg .line.sub::after{display:none}
-.line.sub .n{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font:600 13px/1 var(--num);color:#40546f;background:#d3deed}
-.line.sub.ok .n{color:#fff;background:linear-gradient(140deg,#0f7fdd,var(--deep))}
-.line.sub .k{color:var(--coal);font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1 1 auto}
-.line.sub .v{font:400 14px/1.3 var(--txt);letter-spacing:0;flex:none;max-width:58%;text-align:right}
-.line .dup{color:var(--warn);display:block;font-size:13px}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:6px 10px 0}
-.tile{display:block;padding:8px 12px;min-height:58px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px #d3dce8}
-.tile .k{display:block;font-size:14px}
-.tile .v{display:block}
-.line.tile.words .v{font:500 14px/1.3 var(--txt);letter-spacing:0}
-.caret::after{content:"";display:inline-block;width:2px;height:.95em;margin-left:3px;vertical-align:-.1em;background:var(--blue);animation:blink 1.1s steps(1) infinite}
+/* середина */
+#main{flex:1;min-height:0;display:flex;flex-direction:column;gap:var(--gap)}
+.card{position:relative;flex:none;color:var(--coal);background:linear-gradient(150deg,#fff 0,var(--ice) 40%,var(--ice-2) 100%);border-radius:18px;padding:11px 12px 12px;display:grid;gap:9px;grid-template-columns:minmax(0,1fr)}
+.top{display:flex;align-items:center;gap:8px}
+.top h2{flex:1;min-width:0;margin:0;font:600 20px/1.2 var(--txt);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dup{color:var(--warn);font-size:15px;font-weight:500;margin-top:-5px}
+.sq{flex:none;width:44px;height:42px;border-radius:12px;background:#d3deed;color:var(--coal-2);display:grid;place-items:center}
+.sq svg{width:22px;height:22px}
+.open{flex:none;height:42px;padding:0 12px;border-radius:12px;background:var(--deep);color:#fff;font-weight:600;display:flex;align-items:center;gap:6px}
+.open svg{width:18px;height:18px;stroke-width:2.2}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-radius:12px;background:#d3deed;padding:3px}
+.seg button,.seg span{min-height:38px;border-radius:10px;font-weight:500;display:grid;place-items:center}
+.seg [aria-pressed=true]{background:#fff;box-shadow:0 1px 4px rgba(10,36,89,.22);font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.big{text-align:left;border-radius:13px;background:#fff;box-shadow:inset 0 0 0 1px var(--rule);padding:6px 12px 8px;min-width:0;overflow:hidden}
+.big small{display:block;font-size:16px;color:var(--coal-2)}
+.big strong{display:block;font:700 26px/1.2 var(--num);letter-spacing:-.03em;min-height:31px;white-space:nowrap}
+.big.zero strong{color:#5f6e82}
+.big[aria-current=true]{box-shadow:inset 0 0 0 2.5px var(--blue);background:#dcf3fd}
+.caret::after{content:"";display:inline-block;width:2.5px;height:.95em;margin-left:3px;vertical-align:-.1em;background:var(--blue);animation:blink 1.1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
+.show{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px}
+.show div{min-width:0}
+.show h2{margin:0;font:600 19px/1.2 var(--txt);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.show p{margin:2px 0 0;font-size:16px;color:var(--coal-2)}
+.show strong{flex:none;font:700 30px/1.1 var(--num);letter-spacing:-.04em}
+.show strong.mix{font:600 20px/1.2 var(--txt);letter-spacing:0;color:var(--coal-2)}
 
-/* пульт */
-#panel{position:relative;flex:none;padding:6px 12px calc(12px + env(safe-area-inset-bottom));display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
-#ask{padding:0 6px;min-height:42px;display:flex;flex-direction:column;justify-content:center}
-#ask{position:relative}
-#ask.back{padding-right:124px}
-#undo{position:absolute;right:0;top:0;bottom:0;margin:auto 0;height:38px;padding:0 14px;border-radius:12px;font-weight:600;font-size:15px;background:rgba(34,238,255,.13);box-shadow:inset 0 0 0 1.5px var(--neon)}
-#ask strong{font-weight:600;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#ask span{font-size:14px;color:var(--on-2)}
-#ask span.bad{color:var(--bad)}
-.combos b{font:600 15px/1 var(--num);letter-spacing:-.02em}
-#clear{flex:none;color:#40546f;font-size:14px;font-weight:500;min-height:40px;padding:0 10px;border-radius:12px;background:#d3deed}
-.combos .chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 6px;font:500 14px/1.2 var(--txt);letter-spacing:0;background:rgba(34,238,255,.13);box-shadow:inset 0 0 0 1.5px var(--neon)}
-#ask span:empty{display:none}
-#body{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
-.row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
-.chip,.key,.tab,.field{min-height:46px;border-radius:12px;background:var(--glass);transition:background-color .12s}
-.chip{font:600 16px/1 var(--num);letter-spacing:-.02em}
-.chip.word{font:500 16px/1.1 var(--txt);letter-spacing:0}
-.chip:active,.tab:active,.field:active,.key:active,.side:active{background:var(--deep)}
-[aria-pressed=true]{background:var(--neon)!important;color:#02143f}
-.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;border-radius:14px;overflow:hidden}
-.key{min-height:var(--key);border-radius:0;font:400 21px/1 var(--num)}
-.key svg{width:24px;height:24px;display:block;margin:auto}
-.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;padding:3px;border-radius:14px;background:var(--glass)}
-.tab{min-height:40px;border-radius:11px;font-weight:500;background:none}
-.field{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;padding:0 12px;white-space:nowrap;box-shadow:inset 0 0 0 2px transparent}
-.field span{color:var(--on-2);font-size:14px}
-.field b{font:600 15px/1 var(--num);letter-spacing:-.03em;min-width:0;overflow:hidden}
-.two{--n:2}
-.trio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.1fr);gap:6px}
-#same{font-size:15px}
-#same:disabled{opacity:.42}
-.field[aria-current=true]{background:var(--glass-2);box-shadow:inset 0 0 0 2px var(--neon)}
-.field[aria-current=true] .caret::after{background:var(--neon)}
-.put{display:flex;gap:6px}
-.put>*{flex:none}
-.put input{flex:1}
-input,textarea{min-width:0;width:100%;border:0;border-radius:12px;background:var(--ice);color:var(--coal);padding:12px 14px;min-height:50px;outline:none}
+/* плитки сторінок */
+.tiles{flex:0 1 auto;min-height:44px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:6px;padding:2px;margin:-2px;align-content:start}
+.tiles::-webkit-scrollbar{display:none}
+.tiles.two{max-height:112px}
+.tile{min-height:44px;border-radius:12px;background:var(--glass);font:600 18px/1.1 var(--num);letter-spacing:-.03em;color:#c4d5ee;padding:4px 0;overflow:hidden}
+.tile.ok{background:linear-gradient(140deg,#0b72d0,var(--deep));color:#fff}
+.tile[aria-current=true]{background:var(--ice);color:var(--coal);box-shadow:0 0 0 2px var(--neon),0 0 12px rgba(34,238,255,.6)}
+.vals .tile{min-height:50px;font:600 17px/1.15 var(--txt);letter-spacing:-.01em}
+.vals .tile small{display:block;font-weight:500;font-size:14px;opacity:.9}
+.vals.two{max-height:124px}
+
+.chips{flex:none;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.chip{min-height:50px;border-radius:12px;background:var(--glass);font:600 18px/1.05 var(--num);letter-spacing:-.03em;padding:0 3px}
+.chip.word{font:500 17px/1.1 var(--txt);letter-spacing:0}
+.chip:active,.key:active,.tile:active{background:var(--deep);color:#fff}
+.chip[aria-pressed=true]{background:var(--neon);color:#02143f}
+.keys{flex:1 1 0;min-height:148px;max-height:300px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:2px;border-radius:16px;overflow:hidden}
+.key{background:var(--glass);font:500 26px/1 var(--num)}
+.key svg{width:30px;height:30px;display:block;margin:auto}
+.space{flex:1 0 0;min-height:0}
+
+/* клієнт і посилання */
+input,textarea{min-width:0;width:100%;border:0;border-radius:13px;background:var(--ice);color:var(--coal);padding:12px 14px;min-height:56px;outline:none;font-size:18px}
 input:focus,textarea:focus{box-shadow:0 0 0 2px var(--neon),0 0 16px rgba(34,238,255,.45)}
-input::placeholder,textarea::placeholder{color:#64748a;opacity:1}
-textarea{display:block;resize:none;height:74px}
-.side{min-height:50px;min-width:50px;padding:0 14px;border-radius:12px;background:var(--glass);font-weight:500}
-.side svg{width:20px;height:20px;display:block;margin:auto}
+input::placeholder,textarea::placeholder{color:#46566b;opacity:1}
+textarea{display:block;resize:none;min-height:96px;flex:none}
+.ask{margin:4px 2px 0;flex:none}
+.ask h1{margin:0;font:600 24px/1.2 var(--txt)}
+.ask p{margin:4px 0 0;color:var(--on-2)}
+.tip{flex:none;margin:0;padding:12px 14px;border-radius:13px;line-height:1.35;color:var(--on-2);background:var(--glass-2)}
+.ver{flex:none;text-align:center;font-size:13px;color:var(--on-2);opacity:.8}
+.tip b{color:var(--on);font-weight:600}
 
-/* головна кнопка: коли все готово, загоряється неоном, як знак на логотипі */
-#go{position:relative;min-height:56px;border-radius:16px;font-weight:600;font-size:18px;color:#fff;background:linear-gradient(100deg,#0757c9,#0277cf);
-  box-shadow:inset 0 0 0 2px #d9fbff,inset 0 0 14px 3px rgba(34,238,255,.75),0 0 20px 3px rgba(34,238,255,.6);transition:box-shadow .3s,background-color .15s}
+/* перевірка */
+.card.sum{padding:0 10px}
+.sum{flex:0 1 auto;min-height:120px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:0 10px;gap:0;display:block}
+.sum::-webkit-scrollbar{display:none}
+.r{display:grid;grid-template-columns:minmax(0,1fr) 78px 78px;gap:7px;align-items:center;padding:4px 0;border-top:1px solid var(--rule)}
+.r.th{position:sticky;top:0;z-index:1;margin:0 -10px;padding:9px 10px 6px;border:0;background:var(--ice);font-size:15px;color:var(--coal-2);text-align:center}
+.r.th span:first-child{text-align:left}
+.r.th+.r{border:0}
+.r .nm{display:flex;gap:9px;align-items:center;min-height:44px;text-align:left;font-weight:600;font-size:18px;min-width:0}
+.r .nm i{flex:none;min-width:20px;font:500 16px/1 var(--txt);color:var(--coal-2)}
+.r .nm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cell{min-height:42px;border-radius:11px;background:#fff;box-shadow:inset 0 0 0 1.5px #a9bbd2;font:600 17px/1 var(--num);letter-spacing:-.04em}
+.cell.zero{color:#55657a;font:500 17px/1 var(--txt);letter-spacing:0}
+.cell:active,.nm:active{background:#cfeefb}
+.r.tot{position:sticky;bottom:0;margin:0 -10px;padding:8px 10px 9px;background:var(--ice-2);text-align:center;font:600 16px/1.2 var(--num);letter-spacing:-.04em}
+.r.tot span:first-child{text-align:left;font:500 16px/1.2 var(--txt);letter-spacing:0}
+.box{min-height:58px;border-radius:14px;background:var(--glass);text-align:left;padding:7px 13px;min-width:0;overflow:hidden}
+.box small{display:block;font-size:15px;color:var(--on-2)}
+.box b{display:block;font:600 20px/1.25 var(--num);letter-spacing:-.03em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.box b.t{font:500 17px/1.35 var(--txt);letter-spacing:0}
+.note{flex:none;margin:0 2px;color:var(--gold);font-size:16px}
+
+/* головна кнопка: коли все перевірено, загоряється неоном, як знак на логотипі */
+#foot{flex:none;display:flex;gap:8px;position:relative}
+#side{flex:0 0 36%;border-radius:16px;background:var(--glass);font-weight:600;line-height:1.1;padding:0 6px}
+#go{position:relative;flex:1;min-width:0;min-height:58px;border-radius:16px;font-weight:600;font-size:21px;line-height:1.1;color:#fff;padding:4px 8px;background:linear-gradient(100deg,#0757c9,#0277cf);box-shadow:inset 0 0 0 1.5px rgba(150,220,255,.55);transition:box-shadow .3s}
 #go:active{background:#0757c9}
-#go.act{box-shadow:inset 0 0 0 1.5px rgba(150,220,255,.55)}
 #go.wait{background:var(--glass-2);box-shadow:inset 0 0 0 1.5px rgba(180,200,228,.38)}
-#go.wait:active{background:var(--deep)}
-.fest #go::before{content:"";position:absolute;left:10px;right:10px;top:-6px;height:14px;pointer-events:none;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 14'%3E%3Cpath fill='%23fff' d='M2 9C4 3 14 5 20 3s12-3 20 0 14-1 22 0 18-2 28 5c2 3-3 5-6 3-3 4-8 3-10 0-4 2-7 1-9-1-5 6-11 4-13 0-6 3-10 2-13-1-4 5-10 3-12 0-4 3-9 3-11 0-5 2-15 4-14 0z'/%3E%3C/svg%3E") left top/92px 14px no-repeat,
+#go.send{box-shadow:inset 0 0 0 2px #d9fbff,inset 0 0 14px 3px rgba(34,238,255,.75),0 0 20px 3px rgba(34,238,255,.6)}
+.fest #go::before{content:"";position:absolute;left:10px;right:10px;top:-6px;height:14px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 14'%3E%3Cpath fill='%23fff' d='M2 9C4 3 14 5 20 3s12-3 20 0 14-1 22 0 18-2 28 5c2 3-3 5-6 3-3 4-8 3-10 0-4 2-7 1-9-1-5 6-11 4-13 0-6 3-10 2-13-1-4 5-10 3-12 0-4 3-9 3-11 0-5 2-15 4-14 0z'/%3E%3C/svg%3E") left top/92px 14px no-repeat,
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 14'%3E%3Cpath fill='%23fff' d='M2 9C6 3 14 5 22 3s24-3 34 4c4 4-2 6-6 3-4 5-9 3-11 0-5 3-9 2-12-1-5 5-9 3-11 0-6 3-15 4-14 0z'/%3E%3C/svg%3E") right top/60px 14px no-repeat}
+#toast{position:absolute;left:0;right:0;bottom:calc(100% + 8px);z-index:3;display:flex;align-items:center;gap:10px;justify-content:space-between;padding:12px 14px;border-radius:14px;background:var(--ice);color:var(--coal);font-weight:500;line-height:1.25;box-shadow:0 6px 24px rgba(1,8,36,.55)}
+#toast.bad{background:#ffe3ad}
+#undo{flex:none;min-height:40px;padding:0 14px;border-radius:11px;background:var(--deep);color:#fff;font-weight:600}
 
-/* відправлення: аркуш злітає, над пультом салют */
-#cheer{position:fixed;inset:0;z-index:6;display:none;place-content:center;text-align:center;padding:24px;padding-bottom:36vh;pointer-events:none;text-shadow:0 0 24px rgba(34,238,255,.9)}
+/* відправлення */
+#cheer{position:fixed;inset:0;z-index:6;display:none;place-content:center;text-align:center;padding:24px 24px 30vh;pointer-events:none;text-shadow:0 0 24px rgba(34,238,255,.9)}
 #cheer b{font:700 26px/1.2 var(--num);letter-spacing:-.02em}
-#cheer span{font-size:18px;color:var(--gold);margin-top:8px}
-.sent #cheer{display:grid;animation:pop .35s .2s cubic-bezier(.2,1.4,.4,1) backwards}
+#cheer span{font-size:19px;color:var(--gold);margin-top:8px}
+.sent #cheer{display:grid;animation:pop .35s .15s cubic-bezier(.2,1.4,.4,1) backwards}
 @keyframes pop{from{opacity:0;transform:scale(.8)}}
-.sent #sheet,.sent #garland{animation:fly .5s cubic-bezier(.5,-.25,.7,1) forwards}
-.sent #panel{opacity:.25;transition:opacity .2s}
-@keyframes fly{20%{transform:translateY(7px)}100%{transform:translateY(-120%)}}
-@media (prefers-reduced-motion:reduce){.caret::after,#garland,.sent #cheer{animation:none!important}.sent #sheet,.sent #garland{animation:none;visibility:hidden}*{transition:none!important}}
-@media (max-height:600px){
-  .fest #garland{display:none}.fest #ticket,#ticket{padding:8px 0 6px}#desk,.fest #desk{margin-top:6px}
-  .head{padding-bottom:6px}.head img{width:36px;height:36px;border-radius:11px}.line.who{min-height:36px;padding-block:2px}.line.who .v{font-size:17px}.line.who.empty .v{font-size:17px}
-  .count{position:static;padding-block:4px}.ring{width:46px;height:46px;font-size:18px}.ring svg{inset:-5px;width:56px;height:56px}#more{min-height:38px}#desk{scroll-padding-top:6px}
-  .line.sub{min-height:36px}.tile{min-height:0;padding:5px 10px}
-  #panel{gap:6px;padding-top:2px}#body{gap:6px}#ask{min-height:22px}#ask strong{font-size:15px}#ask span:not(.bad){display:none}
-  .chip,.field,.side{min-height:40px}.tab{min-height:34px}.key{font-size:18px;min-height:clamp(30px,6.4vh,38px)}#go{min-height:46px}
-}
-@media (max-width:350px){.chip{font-size:14px}.tab,.chip.word,.side{font-size:14px;padding-inline:6px}.side{min-width:42px}.field span{font-size:12px}.field{padding:0 8px}.field b{font-size:13px}#more{padding:0 10px}.tile{padding-inline:9px}}
+.sent #head,.sent #nav,.sent #main{animation:fly .45s cubic-bezier(.5,-.25,.7,1) forwards}
+.sent #foot{opacity:.2;transition:opacity .2s}
+@keyframes fly{100%{transform:translateY(-120%);opacity:0}}
+@media (prefers-reduced-motion:reduce){.caret::after,.sent #cheer{animation:none!important}.sent #head,.sent #nav,.sent #main{animation:none;visibility:hidden}*{transition:none!important}}
+
+/* менші екрани: ті самі елементи, щільніше */
+.fest .dot svg{filter:drop-shadow(0 0 5px var(--c))}
+@media (min-height:600px){.fest .dot{width:56px;height:40px;margin-bottom:-4px}.fest .dot i{inset:-7px 0 -5px}.fest .dot svg{left:18.5px;top:4px;width:19px;height:30px}}
+@media (min-height:700px){.fest .dot{height:46px}.fest .dot svg{left:16.5px;width:23px;height:36px}.fest .dot i{inset:-8px -4px -6px}
+  .tiles.two{max-height:162px}.vals.two{max-height:180px}}
+@media (max-height:640px){:root{--gap:7px}.big strong{font-size:23px;min-height:28px}.card{padding:9px 11px 10px;gap:7px}.tile{min-height:38px}.vals .tile{min-height:46px}.tiles.two{max-height:98px}.vals.two{max-height:114px}.chip{min-height:46px}.key{font-size:24px}#go{min-height:54px}.show{min-height:52px}.show strong{font-size:27px}}
+@media (max-height:570px){#app{padding-top:6px;padding-bottom:8px}:root{--gap:5px}#head{min-height:42px}.ring{width:38px;height:38px;font-size:17px}.ring svg{inset:-4px;width:46px;height:46px}#head img{width:40px;height:40px}#who b{font-size:18px}#who span{font-size:15px}.pill{min-height:38px}
+  .fest .dot{height:22px;margin-bottom:-2px}.fest .dot svg{height:17px}#nav button{gap:1px;font-size:14px;padding-bottom:4px}
+  .seg button,.seg span{min-height:32px}.sq,.open{height:36px}.big{padding-block:3px 5px}.big small{font-size:14px}.big strong{font-size:21px;min-height:25px}.top h2{font-size:18px}.dup{font-size:14px}
+  .tile{min-height:34px}.tiles.two{max-height:38px}.vals .tile{min-height:42px}.vals.two{max-height:46px}.chip{min-height:40px}.keys{min-height:124px}.key{font-size:21px}#go{min-height:48px;font-size:19px}.show{min-height:42px}.show h2{font-size:17px}.show p{font-size:14px;margin:0}.box{min-height:50px;padding-block:4px}.r .nm,.cell{min-height:38px}.tip{display:none}.ask h1{font-size:20px}input{min-height:48px}}
+@media (max-height:570px){.seg button,.seg span{min-height:36px}}
+@media (max-height:500px){:root{--gap:4px}#app{padding-top:3px;padding-bottom:5px}#head{min-height:38px}.fest .dot{height:18px}.fest .dot svg{height:14px}.card{padding:6px 9px 7px;gap:4px}.keys{min-height:138px}.key{font-size:20px}#go{min-height:42px}.sum{min-height:90px}}
+@media (max-width:340px){.r{grid-template-columns:minmax(0,1fr) 60px 66px!important}.r .nm i{min-width:15px;font-size:14px}.r .nm{font-size:16px!important}.cell{font-size:14.5px!important}}
+@media (max-width:374px){#nav button{font-size:13.5px}.chip{font-size:16px}.chip.word{font-size:15.5px}.r{grid-template-columns:minmax(0,1fr) 70px 72px;gap:5px}.cell{font-size:16px}.r .nm{font-size:17px;gap:6px}#go{font-size:19px}.open{padding:0 10px}.vals .tile{font-size:15.5px}}
 </style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <div id="app">
-  <svg id="garland" viewBox="0 0 360 46" preserveAspectRatio="xMidYMin meet" aria-hidden="true"></svg>
-  <div id="desk"><div id="sheet"><div id="ticket"></div><div class="ice"></div></div></div>
-  <div id="panel">
-    <div id="ask" aria-live="polite"><strong></strong><span></span><button id="undo" type="button" hidden>Повернути</button></div>
-    <div id="body"></div>
+  <header id="head"></header>
+  <nav id="nav" aria-label="Кроки"><svg id="wire" viewBox="0 0 100 16" preserveAspectRatio="none" aria-hidden="true"><path d="M-2 -4Q4 13 10 5Q20 19 30 5Q40 19 50 5Q60 19 70 5Q80 19 90 5Q96 13 102 -4"/></svg></nav>
+  <main id="main"></main>
+  <div id="foot">
+    <div id="toast" role="status" hidden><span></span><button id="undo" type="button">Повернути</button></div>
+    <button id="side" type="button" hidden></button>
     <button id="go" class="wait" type="button"></button>
   </div>
 </div>
@@ -241,7 +251,7 @@ const store = {
   get(key) { try { return JSON.parse(localStorage.getItem(`order.${key}`)); } catch (e) { return null; } },
   set(key, value) { try { localStorage.setItem(`order.${key}`, JSON.stringify(value)); } catch (e) { /* без пам'яті теж працює */ } },
 };
-const newPage = (link = '') => ({ link, posts: '', type: 0, start: '' });
+const newPage = (link = '') => ({ link, posts: '', type: 0, start: '', likes: '', subs: '' });
 const blank = () => ({
   client: '', tgid: '', pages: [], noPages: false, likes: '', subs: '', each: false, pay: '', cur: '$',
   priority: false, archive: false, noBonus: false, comment: '', from: '', bot: null, at: 0,
@@ -335,87 +345,140 @@ const label = (link) => {
 };
 const clientName = () => s.client.trim().replace(/^(?:https?:\/\/)?(?:www\.)?t\.me\//i, '@');
 const seenAt = (link) => {
-  const at = link && sentPages[pageName(link)];
-  return at && Date.now() - at < 3 * 86400000 ? at : 0;
+  const t = link && sentPages[pageName(link)];
+  return t && Date.now() - t < 3 * 86400000 ? t : 0;
 };
-function when(at) {
-  const d = new Date(at);
+function when(t) {
+  const d = new Date(t);
   const time = d.toLocaleTimeString('uk-UA', { hour: '2-digit', minute: '2-digit' });
   return d.toDateString() === new Date().toDateString() ? `сьогодні о ${time}` : `${d.toLocaleDateString('uk-UA', { day: '2-digit', month: '2-digit' })} о ${time}`;
 }
-// Підписки у замовленні завжди загальні: бот ділить їх порівну між сторінками.
-function subsTotal() {
-  const n = toInt(s.subs, true);
-  return n === null ? null : n * (s.each && s.pages.length > 1 ? s.pages.length : 1);
+const plural = (n, one, few, many) => (n % 10 === 1 && n % 100 !== 11 ? one : n % 10 > 1 && n % 10 < 5 && (n % 100 < 11 || n % 100 > 14) ? few : many);
+const pagesWord = (n) => plural(n, 'сторінка', 'сторінки', 'сторінок');
+const pageReady = (p) => Boolean(cleanLink(p.link)) && toInt(p.posts, false) !== null && (!p.start.trim() || toInt(p.start, false) !== null);
+
+// ---------- лайки й підписки: у кожної сторінки свої, «Усі» лише записує одне число всім ----------
+// Без сторінок значення живуть у самому замовленні.
+const cells = () => (s.pages.length ? s.pages : [s]);
+const many = () => s.pages.length > 1;
+const amount = (k, i) => toInt(cells()[i][k], true);
+const uniform = (k) => { const a = cells().map((c) => c[k]); return a.every((v) => v === a[0]) ? a[0] : null; };
+const sumOf = (k) => cells().reduce((sum, c, i) => sum + (amount(k, i) || 0), 0);
+const evenSplit = (total, n) => Array.from({ length: n }, (_, i) => Math.floor(total / n) + (i < total % n ? 1 : 0));
+
+// Значення, що прийшли на все замовлення (з чату чи вставленого тексту), розкладає по сторінках.
+function spread() {
+  const n = s.pages.length;
+  if (!n) return;
+  if (s.likes) for (const p of s.pages) p.likes = s.likes;
+  const subs = s.subs && toInt(s.subs, true);
+  if (s.subs && subs !== null) {
+    const parts = s.each ? Array(n).fill(subs) : evenSplit(subs, n);
+    s.pages.forEach((p, i) => { p.subs = String(parts[i]); });
+  }
+  s.likes = ''; s.subs = ''; s.each = false;
+}
+// Нова сторінка бере спільне число, якщо воно в усіх однакове.
+const makePage = (link) => {
+  const p = newPage(link);
+  if (s.pages.length) for (const k of ['likes', 'subs']) p[k] = uniform(k) || '';
+  return p;
+};
+// Додає всі посилання з тексту, повторів не робить.
+function addPages(text) {
+  const links = (text.match(/(?:https?:\/\/)?(?:www\.)?onlyfans\.com\/\S+/gi) || []).map(cleanLink).filter(Boolean);
+  const add = [...new Set(links)].filter((l) => !s.pages.some((p) => cleanLink(p.link) === l)).map(makePage);
+  s.pages = [...s.pages.filter((p) => p.link.trim()), ...add];
+  if (s.pages.length) s.noPages = false;
+  spread();
+  return add.length;
 }
 
 // ---------- що ще не заповнено: { at, text } або готове замовлення ----------
 function collect() {
-  const need = (text, k, i, f) => ({ text, at: { k, i, f } });
-  if (!s.client.trim()) return need('Спочатку вкажіть клієнта', 'client');
-  if (s.tgid.trim() && !/^\d{5,20}$/.test(s.tgid.trim())) return need('ID складається лише з цифр', 'client');
+  const need = (text, where) => ({ text, at: where });
+  if (!s.client.trim()) return need('Спочатку вкажіть клієнта', { k: 'client' });
+  if (s.tgid.trim() && !/^\d{5,20}$/.test(s.tgid.trim())) return need('ID складається лише з цифр', { k: 'client' });
 
-  if (!s.pages.length && !s.noPages) return need('Вставте одне або кілька посилань', 'page', 0, 'link');
+  if (!s.pages.length && !s.noPages) return need('Вставте одне або кілька посилань', { k: 'page', i: 0, f: 'link' });
   const pages = [];
   for (let i = 0; i < s.pages.length; i++) {
     const p = s.pages[i];
     const link = cleanLink(p.link);
-    if (!p.link.trim()) return need('Вставте посилання', 'page', i, 'link');
-    if (!link) return need('Посилання має починатися з onlyfans.com', 'page', i, 'link');
-    if (pages.some((x) => x.link === link)) return need('Таке посилання вже є в замовленні', 'page', i, 'link');
+    if (!link) return need(p.link.trim() ? 'Посилання має починатися з onlyfans.com' : 'Вставте посилання', { k: 'page', i, f: 'link' });
+    if (pages.some((x) => x.link === link)) return need('Таке посилання вже є в замовленні', { k: 'page', i, f: 'link' });
     const posts = toInt(p.posts, false);
-    if (posts === null) return need('Скільки постів на сторінці?', 'page', i, 'posts');
+    if (posts === null) return need('Впишіть, скільки постів', { k: 'page', i, f: 'posts' });
     const start = p.start.trim() ? toInt(p.start, false) : 0;
-    if (start === null) return need('Старт має бути числом', 'page', i, 'start');
+    if (start === null) return need('Старт має бути числом', { k: 'page', i, f: 'start' });
     pages.push({ link, posts, type: p.type, start });
   }
 
-  if (!s.likes.trim()) return need('Оберіть, скільки лайків', 'likes');
-  const likes = toInt(s.likes, true);
-  if (likes === null) return need('Не зрозуміло, скільки лайків', 'likes');
-  if (!s.subs.trim()) return need('Оберіть, скільки підписок', 'subs');
-  const subs = subsTotal();
-  if (subs === null) return need('Не зрозуміло, скільки підписок', 'subs');
-  if (!s.pay.trim()) return need('Оберіть або наберіть суму', 'pay');
+  const vals = {};
+  for (const [k, text] of [['likes', 'Оберіть, скільки лайків'], ['subs', 'Оберіть, скільки підписок']]) {
+    vals[k] = cells().map((_, i) => amount(k, i));
+    const miss = vals[k].indexOf(null);
+    if (miss >= 0) return need(text, { k, p: many() && !vals[k].every((v) => v === null) ? miss : many() ? 'all' : 0 });
+  }
+  if (!s.pay.trim()) return need('Оберіть або наберіть суму', { k: 'pay' });
   const pay = toMoney(s.pay);
-  if (pay === null) return need('Не зрозуміла сума', 'pay');
+  if (pay === null) return need('Не зрозуміла сума', { k: 'pay' });
 
   const order = {
-    v: 1, client: s.client.trim(), id: s.tgid.trim(), likes, subs, pay: pay + s.cur, pages,
+    v: 1, client: s.client.trim(), id: s.tgid.trim(), pay: pay + s.cur, pages,
     priority: s.priority, archive: s.archive, noBonus: s.noBonus, comment: s.comment.trim(),
   };
+  const total = vals.subs.reduce((a, b) => a + b, 0);
+  // Однакові значення надсилаємо одним числом, як і раніше. Різні: окремо для кожної сторінки.
+  if (vals.likes.every((v) => v === vals.likes[0]) && evenSplit(total, vals.subs.length).every((v, i) => v === vals.subs[i])) {
+    Object.assign(order, { likes: vals.likes[0], subs: total });
+  } else {
+    order.v = 2;
+    pages.forEach((p, i) => Object.assign(p, { l: vals.likes[i], s: vals.subs[i] }));
+  }
   if (new TextEncoder().encode(JSON.stringify(order)).length > 4096) {
-    return need('Забагато даних для одного замовлення, розділіть його на два', 'extra');
+    return need('Забагато сторінок для одного замовлення, розділіть його на два', { k: 'check' });
   }
   return { order };
 }
 
 // ---------- де ми зараз ----------
+// k: client, page {i, f}, likes/subs {p: 'all' або номер}, pay, extra, check. back: прийшли виправити з перевірки.
 let at = { k: 'client' };
-let fresh = true;   // наступна цифра замінює число, а не дописується
-let problem = '';   // показуємо помилку лише після спроби піти далі
-let filled = '';    // що знайшла розумна вставка
-const same = (a, b) => a.k === b.k && (a.k !== 'page' || (a.i === b.i && a.f === b.f));
+let fresh = true;    // наступна цифра замінює число, а не дописується
+let toast = null;    // { text, bad }
+let undo = null;     // як повернути останню велику зміну
+const same = (a, b) => a.k === b.k && a.i === b.i && a.f === b.f && a.p === b.p;
 
-let undo = null;    // щойно прибрана сторінка: { page, i }
-
-function goTo(next) {
+function goTo(next, message) {
   // Порожня сторінка зникає сама, щойно з неї пішли.
   const target = next.k === 'page' ? s.pages[next.i] : null;
+  const chosen = typeof next.p === 'number' ? s.pages[next.p] : null;
   s.pages = s.pages.filter((p) => p.link.trim() || p === target);
   at = { ...next };
-  undo = null;
   if (at.k === 'page') {
     at.i = target ? s.pages.indexOf(target) : s.pages.length;
     if (!target) {
       s.noPages = false;
-      s.pages.push(newPage());
+      s.pages.push(makePage(''));
       at.f = 'link';
-    }
+    } else if (!cleanLink(target.link)) at.f = 'link';
   }
+  if (at.k === 'likes' || at.k === 'subs') at.p = !many() ? 0 : chosen ? s.pages.indexOf(chosen) : 'all';
   fresh = true;
-  problem = '';
-  filled = '';
+  undo = null;
+  toast = message ? { text: message } : null;
+  draw();
+}
+// Після заповнення: туди, звідки прийшли виправляти, або до першого незаповненого.
+const forward = (message) => goTo(collect().at || { k: 'check' }, message);
+const onward = () => (at.back ? goTo({ k: 'check' }) : forward()); // уже заповнені кроки пропускаємо
+const ahead = (k, usual) => { const c = collect(); return !c.at ? 'перевірка' : c.at.k === k || c.at.k === 'client' ? usual : NAMES[c.at.k]; };
+const after = (next) => (at.back ? goTo({ k: 'check' }) : goTo(next));
+
+function withUndo(text, restore) {
+  undo = restore;
+  toast = { text };
   draw();
 }
 function removePage(i) {
@@ -423,56 +486,50 @@ function removePage(i) {
   const here = at.k === 'page' ? s.pages[at.i] : null;
   s.pages.splice(i, 1);
   if (here && here !== page) at.i = s.pages.indexOf(here);
-  else if (here) {
-    if (s.pages.length) forward();
-    else goTo({ k: 'page', i: 0, f: 'link' });
-  }
-  problem = '';
-  filled = '';
-  undo = null;
-  if (page.link.trim()) {
-    undo = { page, i };
-    filled = `Прибрав ${label(cleanLink(page.link) || page.link)}`;
-  }
-  draw();
+  else if (s.pages.length) goTo(at.back ? { k: 'check' } : { k: 'page', i: Math.min(i, s.pages.length - 1), f: 'posts' });
+  else goTo({ k: 'page', i: 0, f: 'link' });
+  if (!page.link.trim()) return draw();
+  withUndo(`Прибрав ${label(cleanLink(page.link) || page.link)}`, () => {
+    s.pages = s.pages.filter((p) => p.link.trim());
+    s.pages.splice(i, 0, page);
+    goTo({ k: 'page', i, f: 'posts' });
+  });
 }
 function clearAll() {
   const all = s;
   s = blank();
   goTo({ k: 'client' });
-  undo = { all };
-  filled = 'Усе очищено';
-  draw();
+  withUndo('Усе очищено', () => { s = all; forward(); });
 }
-function restorePage() {
-  if (undo.all) {
-    s = undo.all;
-    return forward();
-  }
-  const { page, i } = undo;
-  s.pages = s.pages.filter((p) => p.link.trim());
-  s.pages.splice(i, 0, page);
-  goTo({ k: 'page', i, f: cleanLink(page.link) ? 'posts' : 'link' });
+
+// ---------- числа ----------
+const EXTRA = { likes: 'к', subs: '00', pay: ',', posts: '00', start: '00' };
+const active = () => (at.k === 'page' ? (at.f === 'link' ? null : at.f) : EXTRA[at.k] ? at.k : null);
+function getValue() {
+  if (at.k === 'page') return s.pages[at.i][at.f];
+  if (at.k === 'pay') return s.pay;
+  return at.p === 'all' ? uniform(at.k) || '' : cells()[at.p][at.k];
 }
-const forward = () => goTo(collect().at || { k: 'extra' });
-
-// ---------- числа: значення, у яке пишуть клавіші ----------
-const numbers = {
-  likes: { extra: 'к', get: () => s.likes, set: (v) => { s.likes = v; } },
-  subs: { extra: '00', get: () => s.subs, set: (v) => { s.subs = v; } },
-  pay: { extra: ',', get: () => s.pay, set: (v) => { s.pay = v; } },
-  posts: { extra: '00', get: () => s.pages[at.i].posts, set: (v) => { s.pages[at.i].posts = v; } },
-  start: { extra: '00', get: () => s.pages[at.i].start, set: (v) => { s.pages[at.i].start = v; } },
-};
-const current = () => numbers[at.k === 'page' ? at.f : at.k];
-
+function setValue(v) {
+  if (at.k === 'page') s.pages[at.i][at.f] = v;
+  else if (at.k === 'pay') s.pay = v;
+  else if (at.p === 'all') {
+    const k = at.k;
+    if (uniform(k) === null) { // були різні: даємо повернути
+      const old = s.pages.map((p) => [p, p[k]]);
+      undo = () => { for (const [p, x] of old) p[k] = x; goTo({ k, p: 'all', back: at.back }); };
+      toast = { text: 'Записую всім однаково' };
+    }
+    for (const c of cells()) c[k] = v;
+  } else cells()[at.p][at.k] = v;
+}
 function type(key) {
-  const f = current();
-  if (!f) return;
-  let v = fresh ? '' : f.get();
+  const k = active();
+  if (!k) return;
+  let v = fresh ? '' : getValue();
   if (key === 'back') v = fresh ? '' : v.slice(0, -1);
   else if (key === 'к' || key === ',') {
-    if (key !== f.extra && !(key === ',' && at.k === 'likes')) return;
+    if (key !== EXTRA[k] && !(key === ',' && k === 'likes')) return;
     if (!v || /[к,]$/.test(v) || (key === ',' && v.includes(','))) return;
     v += key;
   } else {
@@ -481,126 +538,127 @@ function type(key) {
     if (/^00+$/.test(v)) v = '0';
     if (v.length > 9 || /,\d{3}/.test(v)) return;
   }
-  f.set(v);
+  if (toast && !undo) toast = null;
+  setValue(v);
   fresh = false;
-  problem = '';
   draw();
 }
 
-// ---------- квиток ----------
-function line(where, key, value, { empty = false, cls = '', note = null, caret = false } = {}) {
-  const on = where.k === at.k && (where.k !== 'page' || where.i === at.i);
-  return h('button', {
-    class: `line ${cls} ${empty ? 'empty' : ''}`, 'aria-current': on ? 'true' : undefined, on: () => goTo(where),
-  }, h('span', { class: 'k' }, key), h('span', { class: 'v' }, h('span', { class: caret && on ? 'caret' : '' }, caret && on && empty ? '' : value), note));
-}
-
-const plural = (n, one, few, many) => (n % 10 === 1 && n % 100 !== 11 ? one : n % 10 > 1 && n % 10 < 5 && (n % 100 < 11 || n % 100 > 14) ? few : many);
-const pagesWord = (n) => plural(n, 'сторінка', 'сторінки', 'сторінок');
-const pageReady = (p) => Boolean(cleanLink(p.link)) && toInt(p.posts, false) !== null && (!p.start.trim() || toInt(p.start, false) !== null);
-
-// Кільце у формі «С» з логотипа: число сторінок, дуга росте, коли на сторінках вказані пости.
-function ring(total, ready) {
-  const arc = 2 * Math.PI * 30;
-  const open = 0.8; // решта кола лишається відкритою
-  const part = total ? open * ready / total : 0;
-  const t = document.createElement('template');
-  t.innerHTML = `<svg viewBox="0 0 80 80" aria-hidden="true"><defs><linearGradient id="arc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a5be8"/><stop offset=".5" stop-color="#00b3ea"/><stop offset="1" stop-color="#22eeff"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter></defs>
-    <g transform="rotate(36 40 40)"><circle cx="40" cy="40" r="30" stroke="#33465c" stroke-dasharray="${arc * open} ${arc}"/>
-    <circle cx="40" cy="40" r="30" stroke="#22eeff" filter="url(#glow)" opacity="${part ? 0.9 : 0}" stroke-dasharray="${arc * part} ${arc}"/>
-    <circle cx="40" cy="40" r="30" stroke="url(#arc)" opacity="${part ? 1 : 0}" stroke-dasharray="${arc * part} ${arc}"/></g></svg>`;
-  return h('div', { class: `ring ${total > 99 ? 'long' : ''}` }, t.content.firstChild, h('span', {}, String(total)));
-}
-
-function drawTicket() {
-  const rows = [];
-  const who = h('button', {
-    class: `line who ${s.client.trim() ? '' : 'empty'}`, 'aria-current': at.k === 'client' ? 'true' : undefined, on: () => goTo({ k: 'client' }),
-  }, h('span', { class: 'v' }, clientName() || 'Хто замовляє?', s.tgid.trim() && h('small', {}, `ID ${s.tgid.trim()}`)));
-  rows.push(h('div', { class: 'head' }, h('img', { src: LOGO, alt: '' }), who,
-    last && !s.client && !s.pages.length && h('button', { id: 'restore', on: restore }, 'Повернути попереднє'),
-    started() && h('button', { id: 'clear', on: clearAll }, 'Очистити')));
-
-  const n = s.pages.length;
-  const ready = s.pages.filter(pageReady).length;
-  rows.push(h('div', { class: 'count' }, ring(n, ready),
-    h('div', { class: 't' }, h('span', { class: 'nick' }, clientName()), h('b', {}, pagesWord(n)),
-      h('span', { class: n && ready === n ? 'done' : '' }, !n ? (s.noPages ? 'замовлення без сторінки' : 'вставте всі посилання разом') : ready === n ? (n === 1 ? 'заповнена' : 'усі заповнені') : `заповнено ${ready} з ${n}`)),
-    h('button', { id: 'more', 'aria-label': 'Додати сторінку', on: () => goTo({ k: 'page', i: n, f: 'link' }) }, 'Додати')));
-
-  if (n) {
-    rows.push(h('div', { class: 'pages' }, ...s.pages.map((p, i) => {
-      const link = cleanLink(p.link);
-      const posts = toInt(p.posts, false);
-      const start = toInt(p.start, false);
-      const bits = !link ? 'немає посилання' : posts === null ? 'скільки постів?' : [
-        `${fmt(posts)}\u00A0${plural(posts, 'пост', 'пости', 'постів')}`,
-        isTrial(link) ? 'тріал' : p.type ? 'тимчасова' : null,
-        start ? `старт\u00A0${fmt(start)}` : null,
-      ].filter(Boolean).join(', ');
-      const dup = seenAt(link);
-      const here = at.k === 'page' && at.i === i;
-      return h('div', { class: `pg ${here ? 'on' : ''}` }, h('button', {
-        class: `line sub ${pageReady(p) ? 'ok' : 'empty'}`, 'aria-current': here ? 'true' : undefined, on: () => goTo({ k: 'page', i, f: link ? 'posts' : 'link' }),
-      }, h('span', { class: 'n' }, String(i + 1)), h('span', { class: 'k' }, link ? label(link) : 'Нова сторінка'),
-        h('span', { class: 'v' }, h('span', {}, bits), dup ? h('span', { class: 'dup' }, `вже була ${when(dup)}`) : null)),
-        h('button', { class: 'drop', 'aria-label': `Прибрати ${link ? label(link) : 'порожню сторінку'}`, on: () => removePage(i) }, icon(ICON.x)));
-    })));
+// ---------- вставка ----------
+const desktop = matchMedia('(pointer: fine)').matches;
+const NICK = /^(?:(?:https?:\/\/)?(?:www\.)?t\.me\/|@)?([A-Za-z]\w{3,31})\/?$/i;
+const complain = (text) => {
+  toast = { text, bad: true };
+  undo = null;
+  haptic('error');
+  draw();
+  if (!calm && $('toast').animate) $('toast').animate([{ transform: 'none' }, { transform: 'translateX(-7px)' }, { transform: 'translateX(6px)' }, { transform: 'none' }], 260);
+};
+// Вставлене саме знаходить своє місце: цифри стають ID, нік клієнтом, посилання сторінками.
+// Повертає false, якщо це щось інше.
+function absorb(text) {
+  const nick = text.match(NICK);
+  if (/^[\d\s]{5,24}$/.test(text)) s.tgid = text.replace(/\s/g, '');
+  else if (nick) {
+    const now = `@${nick[1]}`;
+    if (clientName().toLowerCase() !== now.toLowerCase() && s.client.trim()) s.tgid = ''; // ID був від іншого клієнта
+    s.client = /^@/.test(text) || !/t\.me/i.test(text) ? now : text;
+  } else if (s.tgid.trim() && !s.client.trim() && text.length <= 40 && /^[^\d@/\n]+$/.test(text)) {
+    s.client = text; // клієнт без ніка: ID та ім'я
+  } else {
+    const before = s.pages.length;
+    const got = fillFrom(text);
+    if (!got.length) return false;
+    spread();
+    if (got.length > 1 || !s.client) {
+      forward(`Заповнив: ${got.join(', ')}. ${s.client ? 'Перевірте' : 'Додайте клієнта'}`);
+      return true;
+    }
+    if (s.pages.length > before) { forward(); return true; }
   }
-
-  const likes = toInt(s.likes, true);
-  const subs = toInt(s.subs, true);
-  const total = subsTotal();
-  let split = null;
-  if (n > 1 && subs) {
-    const lo = Math.floor(total / n);
-    split = h('small', {}, s.each ? `разом ${fmt(total)}` : `по ${fmt(lo)}${total % n ? ` або ${fmt(lo + 1)}` : ''} на сторінку`);
+  if (s.client.trim()) { forward(); return true; } // ID бот знайде сам або спитає після замовлення
+  goTo({ k: 'client' });
+  if (desktop) $('client').focus(); // на телефоні клавіатура лише заважала б
+  return true;
+}
+// Посилання на відкриту порожню сторінку; якщо їх кілька, решта стає новими сторінками.
+function putLinks(text) {
+  if (!/onlyfans\.com\/\S/i.test(text)) return false;
+  const p = s.pages[at.i];
+  const keep = p.link;
+  p.link = '';
+  const n = addPages(text);
+  if (!n) {
+    if (!keep) s.pages.push(p); else { p.link = keep; if (!s.pages.includes(p)) s.pages.push(p); }
+    at.i = s.pages.indexOf(p);
+    complain('Таке посилання вже є в замовленні');
+    return true;
   }
-  const extra = [s.priority && 'пріоритет', s.archive && 'архів', s.noBonus && 'без доп лайків', s.comment.trim() && 'коментар'].filter(Boolean).join(', ');
-  rows.push(h('div', { class: 'tiles' },
-    line({ k: 'likes' }, 'Лайки', at.k === 'likes' && s.likes ? s.likes : likes === 0 ? 'без' : likes ? short(likes) : s.likes || 'обрати',
-      { cls: 'tile', empty: !s.likes, caret: true, note: n > 1 && likes ? h('small', {}, 'на кожну сторінку') : null }),
-    line({ k: 'subs' }, 'Підписки', !s.subs ? 'обрати' : subs === 0 ? 'без' : subs === null ? s.subs : `${n > 1 && s.each ? `${n} × ` : ''}${fmt(subs)}`,
-      { cls: 'tile', empty: !s.subs, caret: true, note: split }),
-    line({ k: 'pay' }, 'Оплата', s.pay ? `${s.pay}${s.cur}` : 'обрати', { cls: 'tile', empty: !s.pay, caret: true }),
-    line({ k: 'extra' }, 'Додатково', extra || 'нічого', { cls: `tile ${extra ? 'words' : ''}`, empty: !extra })));
-
-  $('ticket').replaceChildren(...rows);
-  drawGarland([s.client.trim(), n ? ready === n : s.noPages, likes !== null && s.likes, subs !== null && s.subs, s.pay && toMoney(s.pay) !== null]);
+  forward(n > 1 ? `Додав ${n} ${pagesWord(n)}` : null);
+  return true;
+}
+// Скопійований ID приймаємо й на кроці сторінок.
+function takeId(text) {
+  if (!/^\d{5,15}$/.test(text)) return false;
+  s.tgid = text;
+  toast = { text: `Записав ID ${text}. Тепер посилання` };
+  draw();
+  return true;
+}
+let pasteFails = 0;
+const canPaste = () => pasteFails < 2 && Boolean(navigator.clipboard && navigator.clipboard.readText);
+async function pasteNow(what, box) {
+  let text;
+  try {
+    text = (await navigator.clipboard.readText()).trim();
+  } catch (e) {
+    pasteFails += 1;
+    complain(desktop ? 'Натисніть Ctrl+V' : 'Затисніть поле і виберіть «Вставити»');
+    $(box).focus();
+    return;
+  }
+  if (!text) return complain(`Нічого не скопійовано. Скопіюйте ${what}`);
+  if (at.k === 'page' && takeId(text)) return undefined;
+  const ok = at.k === 'page' ? putLinks(text) : absorb(text);
+  if (!ok) complain(`Скопійовано не ${what}: «${text.replace(/\s+/g, ' ').slice(0, 22)}»`);
+}
+// Сторінки відкриваємо в тому браузері, де вже виконано вхід. На телефоні питаємо один раз і запам'ятовуємо;
+// на комп'ютері Telegram сам бере звичайний браузер системи.
+const BROWSERS = [['chrome', 'Chrome'], ['default', 'Safari'], ['edge', 'Edge']];
+if (inTelegram && /^android/.test(tg.platform)) BROWSERS[1][1] = 'Звичайний'; // Safari на Android немає
+const canChoose = inTelegram && /^(ios|android)/.test(tg.platform) && Boolean(tg.isVersionAtLeast && tg.isVersionAtLeast('7.6'));
+const browser = () => BROWSERS.find(([id]) => id === store.get('browser'));
+function openPage(p) {
+  if (canChoose && !browser()) return goTo({ k: 'browser', i: s.pages.indexOf(p), back: at.back });
+  const link = cleanLink(p.link);
+  const pick = canChoose && browser()[0] !== 'default' ? { try_browser: browser()[0] } : undefined;
+  p.seen = true;
+  if (inTelegram && tg.openLink) tg.openLink(link, pick); else window.open(link, '_blank', 'noopener');
+  return draw();
 }
 
-// ---------- святкове: лише з 10 грудня до 14 січня, далі зникає саме ----------
 const now = new Date();
 const holidays = (now.getMonth() === 11 && now.getDate() >= 10) || (now.getMonth() === 0 && now.getDate() <= 14);
 const newYear = now.getMonth() === 11 ? now.getFullYear() + 1 : now.getFullYear();
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.body.classList.toggle('fest', holidays);
 
-const BULBS = [[30, 17], [105, 27], [180, 19], [255, 27], [330, 17]];
-if (holidays) {
-  $('garland').innerHTML = `<defs>${BULBS.map((_, i) => `<radialGradient id="h${i}"><stop/><stop offset="1" stop-opacity="0"/></radialGradient>`).join('')}</defs>
-    <path d="M-60 -4Q-10 34 30 10T105 18T180 10T255 18T330 10T420 -4"/>${BULBS.map(([x, y], i) => `<g><circle class="halo" cx="${x}" cy="${y + 7}" r="21" fill="url(#h${i})"/><rect class="cap" x="${x - 3}" y="${y - 7}" width="6" height="6" rx="1.500"/><path class="bulb" style="stroke:none" d="M${x} ${y - 2}c5 2 6.500 6 6 9.500s-3 6.500-6 9c-3-2.500-5.500-5.500-6-9s1-7.500 6-9.500z"/></g>`).join('')}`;
-}
-function drawGarland(done) {
-  if (!holidays) return;
-  [...$('garland').querySelectorAll('g')].forEach((g, i) => g.classList.toggle('lit', Boolean(done[i])));
-  $('garland').classList.toggle('all', done.every(Boolean));
-  glow(calm ? 0 : performance.now());
-}
-// RGB дуже повільно: повне коло кольорів за 48 секунд, «дихання» 9 секунд. Готові частини світять яскраво, решта ледь тліє.
+// RGB дуже повільно: повне коло кольорів за 48 секунд, «дихання» 9 секунд.
+// Готовий крок світить яскраво весь час, решта плавно розгорається й гасне.
 function glow(ms) {
   if (!holidays) return;
   const t = ms / 1000;
-  [...$('garland').querySelectorAll('g')].forEach((g, i) => {
-    const color = `hsl(${Math.round(t * 7.5 + i * 72) % 360},100%,68%)`;
+  [...$('nav').querySelectorAll('button')].forEach((b, i) => {
     const breath = 0.5 + 0.5 * Math.sin(t * 0.7 + i * 1.3);
-    const lit = g.classList.contains('lit');
-    $(`h${i}`).querySelectorAll('stop').forEach((x) => { x.style.stopColor = color; });
-    g.querySelector('.halo').style.opacity = lit ? 0.6 + 0.4 * breath : 0.1 + 0.14 * breath;
-    g.querySelector('.bulb').style.fill = color;
-    g.querySelector('.bulb').style.opacity = lit ? 0.82 + 0.18 * breath : 0.42 + 0.14 * breath;
+    const lit = b.classList.contains('done');
+    const set = (k, v) => b.firstElementChild.style.setProperty(k, v);
+    set('--c', `hsl(${Math.round(t * 7.5 + i * 72) % 360},100%,68%)`);
+    set('--halo', lit ? 0.7 + 0.3 * breath : 0.1 + 0.4 * breath);
+    set('--lamp', lit ? 0.92 + 0.08 * breath : 0.4 + 0.4 * breath);
   });
 }
+// Коли в системі вимкнено анімації, сніг стоїть, а кольори гірлянди все одно плавно змінюються.
+if (calm && holidays) setInterval(() => glow(performance.now()), 120);
 
 const sky = (() => {
   const c = $('sky');
@@ -612,15 +670,16 @@ const sky = (() => {
     w = innerWidth; hh = innerHeight;
     c.width = w * k; c.height = hh * k;
     g.setTransform(k, 0, 0, k, 0, 0);
-    flakes = holidays ? Array.from({ length: Math.min(70, Math.round(w * hh / 6500)) }, () => flake(Math.random() * hh)) : [];
+    flakes = holidays ? Array.from({ length: Math.round(w / 28) }, () => flake(Math.random() * 110)) : [];
     if (calm) paint(0);
   }
   function paint(dt) {
+    const floor = document.body.classList.contains('sent') ? hh : $('main').offsetTop; // над текстом сніг не падає
     g.clearRect(0, 0, w, hh);
-    g.fillStyle = 'rgba(240,248,255,.75)';
+    g.fillStyle = 'rgba(240,248,255,.5)';
     for (const f of flakes) {
       f.y += f.v * dt; f.a += dt;
-      if (f.y > hh + 4) Object.assign(f, flake(-4));
+      if (f.y > floor) Object.assign(f, flake(-4));
       g.beginPath(); g.arc(f.x + Math.sin(f.a) * 6, f.y, f.r, 0, 7); g.fill();
     }
     for (const p of sparks) {
@@ -660,289 +719,350 @@ const sky = (() => {
   };
 })();
 
-$('desk').addEventListener('scroll', () => $('desk').classList.toggle('scrolled', $('desk').scrollTop > 40), { passive: true });
-// Лише після пульта: він буває різної висоти й може закрити активний рядок.
-function showActive() {
-  const active = $('ticket').querySelector('[aria-current=true]');
-  if (active) active.scrollIntoView({ block: 'nearest' });
-}
-
-// ---------- пульт ----------
+// ---------- деталі екранів ----------
 const press = (text, on, action, cls = 'chip') => h('button', { class: cls, 'aria-pressed': on ? 'true' : 'false', on: action }, text);
-const row = (n, ...kids) => {
-  const el = h('div', { class: 'row' }, ...kids);
-  el.style.setProperty('--n', n);
-  return el;
-};
-const tabs = (name, ...kids) => h('div', { class: 'tabs', role: 'group', 'aria-label': name }, ...kids);
-
-function keypad(extra) {
+const chips = (n, ...kids) => { const el = h('div', { class: 'chips' }, ...kids); el.style.setProperty('--n', n); return el; };
+function keypad() {
   const key = (k, text = k, name) => h('button', { class: 'key', 'data-key': k, 'aria-label': name, on: () => type(k) }, text);
-  return h('div', { class: 'keys' }, ...'123456789'.split('').map((d) => key(d)), key(extra), key('0'), key('back', icon(ICON.back), 'Стерти'));
+  return h('div', { class: 'keys' }, ...'123456789'.split('').map((d) => key(d)), key(EXTRA[active()]), key('0'), key('back', icon(ICON.back), 'Стерти'));
 }
-
 const field = (props) => h('input', { autocomplete: 'off', autocapitalize: 'off', spellcheck: false, ...props });
+const ask = (title, text) => h('div', { class: 'ask' }, h('h1', {}, title), text && h('p', {}, text));
+function tiles(cls, items) {
+  const cols = items.length <= 6 ? items.length : items.length <= 12 ? Math.ceil(items.length / 2) : 6;
+  const el = h('div', { class: `tiles ${cls} ${items.length > 6 ? 'two' : ''}` }, ...items);
+  el.style.setProperty('--c', cols);
+  return el;
+}
+const show = (v, k) => { const n = toInt(v, true); return n === 0 ? 'без' : n === null ? v : k === 'subs' && n < 100000 ? fmt(n) : short(n); };
 
-const desktop = matchMedia('(pointer: fine)').matches;
-const NICK = /^(?:(?:https?:\/\/)?(?:www\.)?t\.me\/|@)?([A-Za-z]\w{3,31})\/?$/i;
-const complain = (text) => {
-  problem = text;
-  haptic('error');
-  draw();
-  if (!calm && $('ask').animate) $('ask').animate([{ transform: 'none' }, { transform: 'translateX(-7px)' }, { transform: 'translateX(6px)' }, { transform: 'none' }], 260);
-};
-// Вставлене саме знаходить своє місце: цифри стають ID, нік клієнтом, посилання сторінками.
-// Повертає false, якщо це щось інше.
-function absorb(text) {
-  const nick = text.match(NICK);
-  if (/^[\d\s]{5,24}$/.test(text)) s.tgid = text.replace(/\s/g, '');
-  else if (nick) {
-    const now = `@${nick[1]}`;
-    const same = clientName().toLowerCase() === now.toLowerCase();
-    if (same && !s.tgid.trim()) { complain('Це той самий нік. Скопіюйте ID клієнта'); return true; }
-    if (!same && s.client.trim()) s.tgid = ''; // ID був від іншого клієнта
-    s.client = /^@/.test(text) || !/t\.me/i.test(text) ? now : text;
-  } else {
-    const got = fillFrom(text);
-    if (!got.length) return false;
-    if (got.length > 1 || !s.client) {
-      forward(); // якщо ніка немає, лишимося тут і спитаємо його
-      filled = `Заповнив: ${got.join(', ')}. ${s.client ? 'Перевірте' : 'Додайте клієнта'}`;
-      draw();
-      return true;
-    }
-  }
-  if (s.client.trim() && s.tgid.trim()) { forward(); return true; }
-  goTo({ k: 'client' });
-  if (desktop) $(s.client.trim() ? 'tgid' : 'client').focus(); // на телефоні клавіатура лише заважала б
-  return true;
-}
-// Посилання на відкриту сторінку; якщо їх кілька, решта стає новими сторінками.
-function putLinks(text) {
-  const p = s.pages[at.i];
-  const links = [...new Set((text.match(/(?:https?:\/\/)?(?:www\.)?onlyfans\.com\/\S+/gi) || []).map(cleanLink).filter(Boolean))];
-  if (!links.length) return false;
-  const rest = links.filter((l) => !s.pages.some((x) => x !== p && cleanLink(x.link) === l));
-  if (!rest.length) { complain('Таке посилання вже є в замовленні'); return true; }
-  s.pages.splice(at.i, 1, ...rest.map((l, j) => (j ? newPage(l) : Object.assign(p, { link: l }))));
-  goTo({ k: 'page', i: at.i, f: 'posts' });
-  if (rest.length > 1) { filled = `Додав ${rest.length} ${pagesWord(rest.length)}. Скільки постів на цій?`; draw(); }
-  return true;
-}
-
-// Головна кнопка сама вставляє те, що зараз потрібно.
-let pasteFails = 0;
-function pasteStep() {
-  if (pasteFails > 1 || !navigator.clipboard || !navigator.clipboard.readText) return null;
-  if (at.k === 'client' && !s.client.trim()) return { what: 'нік', box: 'client' };
-  if (at.k === 'client' && !s.tgid.trim()) return { what: 'ID', box: 'tgid' };
-  if (at.k === 'page' && !s.pages[at.i].link.trim()) return { what: 'посилання', box: 'link' };
-  return null;
-}
-async function pasteNow({ what, box }) {
-  let text;
-  try {
-    text = (await navigator.clipboard.readText()).trim();
-  } catch (e) {
-    pasteFails += 1;
-    complain(desktop ? 'Натисніть Ctrl+V' : 'Затисніть поле і виберіть «Вставити»');
-    $(box).focus();
-    return;
-  }
-  if (!text) return complain(`Нічого не скопійовано. Скопіюйте ${what}`);
-  const ok = at.k === 'page' ? putLinks(text) : absorb(text);
-  if (!ok) complain(`Скопійовано не ${what}: «${text.replace(/\s+/g, ' ').slice(0, 22)}»`);
-}
-
-// Набори «лайки, підписки, оплата», які вже надсилали на стільки ж сторінок: найчастіші перші.
-function combos() {
-  const count = new Map();
-  for (const c of store.get('combos') || []) {
-    if (c.n !== s.pages.length || (toInt(c.l, true) === 0 && toInt(c.s, true) === 0)) continue;
-    const key = [c.l, c.s, c.e && c.n > 1, c.p, c.c].join('|');
-    count.set(key, { c, times: ((count.get(key) || {}).times || 0) + 1 });
-  }
-  return [...count.values()].reverse().sort((a, b) => b.times - a.times).slice(0, 2).map((x) => x.c);
-}
-// Додає всі посилання з тексту, повторів не робить.
-function addPages(text) {
-  const links = (text.match(/(?:https?:\/\/)?(?:www\.)?onlyfans\.com\/\S+/gi) || []).map(cleanLink).filter(Boolean);
-  const fresh = [...new Set(links)].filter((l) => !s.pages.some((p) => cleanLink(p.link) === l));
-  s.pages = [...s.pages.filter((p) => p.link.trim()), ...fresh.map((l) => newPage(l))];
-  if (s.pages.length) s.noPages = false;
-  return fresh.length;
-}
-
-const panels = {
+// ---------- екрани: { sub, body, go: { text, cls, run }, side } ----------
+const GO = (text, run, ready = true) => ({ text, run, cls: ready ? '' : 'wait' });
+const screens = {
   client() {
     const box = (key, props) => field({
       id: key, value: s[key], enterKeyHint: 'next', ...props,
       oninput: (e) => { s[key] = e.target.value; soft(); },
       onpaste: (e) => { const t = e.clipboardData.getData('text').trim(); if (t && absorb(t)) e.preventDefault(); },
     });
-    const name = s.client.trim();
-    const id = s.tgid.trim();
-    const how = desktop ? 'натисніть Ctrl+V' : 'натисніть кнопку внизу';
+    const has = Boolean(s.client.trim());
     return {
-      title: !name ? 'Хто замовляє?' : !id ? 'Який у нього ID?' : 'Клієнт',
-      hint: !name ? `Скопіюйте нік клієнта і ${how}` : !id ? `Скопіюйте ID і ${how}` : '',
-      body: [box('client', { placeholder: '@nick клієнта', 'aria-label': 'Клієнт' }),
-        h('div', { class: 'put' }, box('tgid', { placeholder: 'ID клієнта', 'aria-label': 'ID клієнта', inputMode: 'numeric' }),
-          !id && h('button', { class: 'side', id: 'noid', on: () => (s.client.trim() ? forward() : complain('Спочатку вкажіть клієнта')) }, 'Без ID'))],
+      sub: has ? 'Клієнт' : 'Нове замовлення',
+      body: [ask(has ? 'Клієнт' : 'Хто замовляє?', has ? null : `Скопіюйте нік клієнта і ${desktop ? 'натисніть Ctrl+V' : 'натисніть кнопку внизу'}`),
+        box('client', { placeholder: '@nick або ім’я', 'aria-label': 'Клієнт' }),
+        box('tgid', { placeholder: 'ID, лише якщо він під рукою', 'aria-label': 'ID клієнта', inputMode: 'numeric' }),
+        started() ? h('button', { class: 'chip word', id: 'clear', on: clearAll }, 'Очистити все замовлення')
+          : last && h('button', { class: 'chip word', id: 'restore', on: restore }, 'Повернути попереднє'),
+        canChoose && browser() && h('button', { class: 'chip word', id: 'browser', on: () => goTo({ k: 'browser' }) }, `Відкривати сторінки: ${browser()[1]}`),
+        h('span', { class: 'space' }),
+        !started() && h('p', { class: 'tip' }, h('b', {}, 'Швидше без форми. '), 'Перешліть боту посилання на клієнта і на сторінки, тут усе вже буде вписано.'),
+        h('small', { class: 'ver' }, 'версія 30.12 20:12')],
+      go: !has && canPaste() ? GO('Вставити нік', () => pasteNow('нік', 'client')) : GO('Далі', () => {
+        const c = collect();
+        if (c.at && c.at.k === 'client') complain(c.text); else if (at.back) goTo({ k: 'check' }); else forward();
+      }, has),
+    };
+  },
+
+  browser() {
+    const target = typeof at.i === 'number' ? s.pages[at.i] : null;
+    return {
+      sub: 'Один раз',
+      body: [ask('Де ви увійшли в OnlyFans?', 'Сторінки відкриватимуться одразу в цьому браузері'),
+        chips(3, ...BROWSERS.map(([id, name]) => press(name, store.get('browser') === id, () => {
+          store.set('browser', id);
+          if (!target) return goTo({ k: 'client' }, `Сторінки відкриватиме ${name}`);
+          goTo({ k: 'page', i: s.pages.indexOf(target), f: 'posts', back: at.back }, 'Інший браузер можна обрати, натиснувши на нік угорі');
+          return openPage(target);
+        }, 'chip word'))),
+        h('div', { class: 'space' })],
+      go: GO('Назад', () => (target ? goTo({ k: 'page', i: at.i, f: 'posts', back: at.back }) : goTo({ k: 'client' }))),
     };
   },
 
   page() {
     const p = s.pages[at.i];
+    const n = s.pages.length;
     const link = cleanLink(p.link);
-    const input = field({
-      id: 'link', value: p.link, inputMode: 'url', placeholder: 'onlyfans.com/...', 'aria-label': 'Посилання на сторінку', enterKeyHint: 'next',
-      oninput: (e) => { p.link = e.target.value; soft(); },
-      onpaste: (e) => { const t = e.clipboardData.getData('text').trim(); if (t && putLinks(t)) e.preventDefault(); },
-    });
-    const remove = h('button', {
-      class: 'side', 'aria-label': 'Прибрати сторінку', on: () => removePage(at.i),
-    }, icon(ICON.del));
+    const strip = n > 1 && tiles('nums', s.pages.map((x, i) => h('button', {
+      class: `tile ${pageReady(x) ? 'ok' : ''}`, 'aria-current': i === at.i ? 'true' : undefined, 'aria-label': `Сторінка ${i + 1}${pageReady(x) ? ', заповнена' : ''}`,
+      on: () => goTo({ k: 'page', i, f: 'posts', back: at.back }),
+    }, String(i + 1))));
 
     if (at.f === 'link' || !link) {
-      const alone = s.pages.length === 1 && !p.link.trim();
+      const alone = n === 1 && !p.link.trim();
       return {
-        title: s.pages.length > 1 ? `Сторінка ${at.i + 1}` : 'Які сторінки?', hint: `Скопіюйте посилання, можна всі разом, і ${desktop ? 'натисніть Ctrl+V' : 'натисніть кнопку внизу'}`,
-        body: [h('div', { class: 'put' }, input, p.link.trim() && remove),
-          !alone && !p.link.trim() && h('button', { class: 'chip word', id: 'cancel', on: () => removePage(at.i) }, 'Не додавати'),
-          alone && h('button', { class: 'chip word', on: () => { s.pages = []; s.noPages = true; forward(); } }, 'Без сторінки')],
+        sub: 'Сторінки', side: null,
+        body: [strip, ask(alone ? 'Які сторінки?' : 'Нова сторінка', `Скопіюйте посилання, можна всі разом, і ${desktop ? 'натисніть Ctrl+V' : 'натисніть кнопку внизу'}`),
+          field({
+            id: 'link', value: p.link, inputMode: 'url', placeholder: 'onlyfans.com/...', 'aria-label': 'Посилання на сторінку', enterKeyHint: 'next',
+            oninput: (e) => { p.link = e.target.value; soft(); },
+            onpaste: (e) => { const t = e.clipboardData.getData('text').trim(); if (t && putLinks(t)) e.preventDefault(); },
+          }),
+          alone ? h('button', { class: 'chip word', id: 'nopages', on: () => { s.pages = []; s.noPages = true; forward(); } }, 'Без сторінки')
+            : h('button', { class: 'chip word', id: 'cancel', on: () => removePage(at.i) }, p.link.trim() ? 'Прибрати' : 'Не додавати')],
+        go: !p.link.trim() && canPaste() ? GO('Вставити посилання', () => pasteNow('посилання', 'link')) : GO('Далі', () => {
+          if (!cleanLink(p.link)) return complain(p.link.trim() ? 'Посилання має починатися з onlyfans.com' : 'Вставте посилання');
+          if (s.pages.some((x) => x !== p && cleanLink(x.link) === cleanLink(p.link))) return complain('Таке посилання вже є в замовленні');
+          return goTo({ k: 'page', i: at.i, f: 'posts' });
+        }, Boolean(link)),
       };
     }
-    const num = (f, name) => h('button', { class: 'field', 'data-f': f, 'aria-current': at.f === f ? 'true' : undefined, on: () => goTo({ k: 'page', i: at.i, f }) },
-      h('span', {}, name), h('b', { class: at.f === f ? 'caret' : '' }, p[f] || (at.f === f ? '' : '0')));
+
+    const num = (f, name) => h('button', {
+      class: `big ${p[f] ? '' : 'zero'}`, 'data-f': f, 'aria-current': at.f === f ? 'true' : undefined, on: () => goTo({ k: 'page', i: at.i, f, back: at.back }),
+    }, h('small', {}, name), h('strong', { class: at.f === f ? 'caret' : '' }, p[f] ? fmt(p[f]) : at.f === f ? '' : f === 'start' ? '0' : ''));
     const setType = (t) => () => { p.type = t; draw(); };
-    // Ті самі пости, старт і тип для решти сторінок, де пости ще порожні.
+    const dup = seenAt(link);
     const rest = s.pages.filter((x) => x !== p && cleanLink(x.link) && !x.posts.trim());
-    const canCopy = rest.length > 0 && toInt(p.posts, false) !== null;
-    const copyAll = () => { for (const x of rest) Object.assign(x, { posts: p.posts, start: p.start, type: p.type }); forward(); };
+    // Далі: пости, старт, наступна незаповнена сторінка, лайки
+    const next = [...s.pages.keys()].slice(at.i + 1).concat([...s.pages.keys()].slice(0, at.i)).find((i) => !pageReady(s.pages[i]));
+    let go;
+    if (at.f === 'posts') {
+      go = p.posts ? GO(at.back ? 'Готово' : 'Далі: старт', () => (at.back ? goTo({ k: 'check' }) : goTo({ k: 'page', i: at.i, f: 'start' })))
+        : p.seen ? GO('Далі: старт', () => complain('Впишіть, скільки постів'), false)
+          : GO('Відкрити сторінку', () => openPage(p));
+    } else {
+      go = GO(at.back ? 'Готово' : next !== undefined ? `Далі: сторінка ${next + 1}` : `Далі: ${ahead('page', 'лайки')}`, () => {
+        if (!p.posts) return goTo({ k: 'page', i: at.i, f: 'posts', back: at.back });
+        return next !== undefined ? after({ k: 'page', i: next, f: 'posts' }) : onward();
+      });
+    }
     return {
-      title: label(link), hint: `${s.pages.length > 1 ? `Сторінка ${at.i + 1} з ${s.pages.length}. ` : ''}${at.f === 'posts' ? 'Скільки постів?' : 'Старт, третє число'}`,
-      body: [
-        h('div', { class: 'put' },
-          h('div', { style: 'flex:1;min-width:0' }, isTrial(link)
-            ? h('div', { class: 'field' }, h('span', {}, 'Тріал'), h('span', {}, 'тип 3 стане сам'))
-            : tabs('Тип сторінки', press('Безкоштовна', p.type === 0, setType(0), 'tab'), press('Тимчасова', p.type === 1, setType(1), 'tab'))),
-          h('button', { class: 'side', 'aria-label': 'Відкрити сторінку', on: () => (inTelegram && tg.openLink ? tg.openLink(link) : window.open(link, '_blank', 'noopener')) }, icon(ICON.open)),
-          remove),
-        h('div', { class: s.pages.length > 1 ? 'trio' : 'row two' }, num('posts', 'Пости'), num('start', 'Старт'),
-          s.pages.length > 1 &&
-          h('button', { class: 'chip word', id: 'same', disabled: !canCopy, on: copyAll }, 'Усім так само')),
-        keypad('00'),
-      ],
+      sub: n > 1 ? `Сторінка ${at.i + 1} з ${n}` : 'Сторінка',
+      body: [strip,
+        h('div', { class: 'card' },
+          h('div', { class: 'top' }, h('h2', {}, label(link)),
+            h('button', { class: 'sq', 'aria-label': 'Прибрати сторінку', on: () => removePage(at.i) }, icon(ICON.del)),
+            h('button', { class: 'open', on: () => openPage(p) }, 'Відкрити', icon(ICON.open))),
+          dup ? h('div', { class: 'dup' }, `Вже була ${when(dup)}`) : null,
+          h('div', { class: 'seg', role: 'group', 'aria-label': 'Тип сторінки' }, ...(isTrial(link) ? [h('span', {}, 'Тріал, тип 3 стане сам')]
+            : [press('Безкоштовна', p.type === 0, setType(0), ''), press('Тимчасова', p.type === 1, setType(1), '')])),
+          h('div', { class: 'pair' }, num('posts', 'Пости'), num('start', 'Старт'))),
+        keypad()],
+      side: at.f === 'start' && p.posts && rest.length && !at.back ? { text: 'Решті так само', run: () => {
+        for (const x of rest) Object.assign(x, { posts: p.posts, start: p.start, type: p.type });
+        forward();
+      } } : null,
+      go,
     };
   },
 
-  likes() {
-    const now = toInt(s.likes, true);
-    const sets = s.subs || s.pay ? [] : combos();
-    const chip = (text, v) => press(text, s.likes && now === toInt(v, true), () => { s.likes = v; forward(); }, v === '0' ? 'chip word' : 'chip');
-    return {
-      title: 'Скільки лайків?', hint: sets.length ? 'Як минулого разу або оберіть нижче' : s.pages.length > 1 ? 'На кожну сторінку' : 'Оберіть або наберіть',
-      body: [sets.length && h('div', { class: 'combos' }, row(sets.length, ...sets.map((c) => h('button', { class: 'chip', on: () => { Object.assign(s, { likes: c.l, subs: c.s, each: c.e, pay: c.p, cur: c.c }); forward(); } },
-        h('span', {}, [toInt(c.l, true) && `${short(toInt(c.l, true))} лайків`, toInt(c.s, true) && `${c.e && c.n > 1 ? `${c.n}×` : ''}${toInt(c.s, true)} підписок`].filter(Boolean).join(' + ')),
-        h('b', {}, `за ${c.p}${c.c}`))))),
-        row(6, ...['11к', '16к', '22к', '27к', '33к'].map((v) => chip(v, v)), chip('Без', '0')), keypad('к')],
+  // Лайки й підписки однакові за будовою
+  amounts(k) {
+    const isLikes = k === 'likes';
+    const n = s.pages.length;
+    const all = at.p === 'all';
+    const v = getValue();
+    const mixed = all && uniform(k) === null;
+    const num = v ? toInt(v, true) : null;
+    const total = sumOf(k);
+        const nextName = ahead(k, isLikes ? 'підписки' : 'оплата');
+    const empty = cells().findIndex((c) => !c[k]);
+    // Рахуємо заново: кнопка щойно могла записати значення
+    const step = () => {
+      const miss = cells().findIndex((c) => !c[k]);
+      const differ = all && uniform(k) === null;
+      if (differ) return miss < 0 ? onward() : goTo({ k, p: miss, back: at.back });
+      if (toInt(getValue() || '-', true) === null) return complain(isLikes ? 'Оберіть, скільки лайків' : 'Оберіть, скільки підписок');
+      return miss >= 0 ? goTo({ k, p: miss, back: at.back }) : onward();
     };
-  },
-
-  subs() {
-    const now = toInt(s.subs, true);
-    const many = s.pages.length > 1;
-    const pick = (v) => () => { s.subs = v; fresh = true; if (many && v !== '0') draw(); else forward(); };
+    const set = (x) => () => {
+      setValue(x);
+      fresh = true;
+      if (many() && all) draw(); else step(); // «Усім» лишає на екрані: можна змінити окрему сторінку
+    };
+    const chip = (text, x) => press(text, num !== null && num === toInt(x, true), set(x), x === '0' ? 'chip word' : 'chip');
+    const ready = mixed ? empty < 0 : num !== null;
+    const strip = many() && tiles('vals', [
+      h('button', { class: 'tile', 'aria-current': all ? 'true' : undefined, on: () => goTo({ k, p: 'all', back: at.back }) }, 'Усі'),
+      ...s.pages.map((p, i) => h('button', {
+        class: `tile ${p[k] ? 'ok' : ''}`, 'aria-current': at.p === i ? 'true' : undefined, 'aria-label': `Сторінка ${i + 1}: ${p[k] ? show(p[k], k) : 'не вказано'}`, on: () => goTo({ k, p: i, back: at.back }),
+      }, h('small', {}, String(i + 1)), p[k] ? show(p[k], k) : '–'))]);
+    const divide = !isLikes && all && !mixed && num > 0 && n > 1;
     return {
-      title: 'Скільки підписок?', hint: !many || !now ? 'Оберіть або наберіть' : s.each ? `${s.pages.length} × ${fmt(now)} = ${fmt(subsTotal())} разом` : `${fmt(now)} на всі ${s.pages.length}, це по ${fmt(Math.floor(now / s.pages.length))} на сторінку`,
+      sub: isLikes ? 'Скільки лайків?' : 'Скільки підписок?',
       body: [
-        many && tabs('Як рахувати', press('Разом на всі', !s.each, () => { s.each = false; draw(); }, 'tab'), press('На кожну', s.each, () => { s.each = true; draw(); }, 'tab')),
-        row(2, press('1200', s.subs && now === 1200, pick('1200')), press('Без', s.subs && now === 0, pick('0'), 'chip word')),
-        keypad('00'),
-      ],
+        h('div', { class: 'card' }, h('div', { class: 'show' },
+          h('div', {}, h('h2', {}, all ? `Усім ${n} сторінкам` : n ? `${n > 1 ? `${at.p + 1}. ` : ''}${label(cleanLink(s.pages[at.p].link) || '')}` : 'На замовлення'),
+            many() && h('p', {}, all ? (total ? `разом ${isLikes ? short(total) : fmt(total)}` : 'або оберіть сторінку нижче') : 'лише цій сторінці')),
+          h('strong', { class: `caret ${mixed ? 'mix' : ''}` }, mixed ? 'різні' : num === 0 ? '0' : v))),
+        strip,
+        isLikes ? chips(6, ...['11к', '16к', '22к', '27к', '33к'].map((x) => chip(x, x)), chip('Без', '0'))
+          : chips(many() && all ? 3 : 2, chip('1200', '1200'), chip('Без', '0'),
+            many() && all && h('button', { class: 'chip word', id: 'divide', disabled: !divide, on: () => {
+              const parts = evenSplit(num, n);
+              s.pages.forEach((p, i) => { p[k] = String(parts[i]); });
+              goTo({ k, p: 'all', back: at.back });
+              withUndo(`Поділив ${fmt(num)} на ${n}`, () => { for (const p of s.pages) p[k] = v; goTo({ k, p: 'all', back: at.back }); });
+            } }, 'Поділити на всіх')),
+        keypad()],
+      go: GO(!all && empty >= 0 && num !== null ? `Далі: сторінка ${empty + 1}` : at.back ? 'Готово' : `Далі: ${nextName}`, step, ready),
     };
   },
+  likes: () => screens.amounts('likes'),
+  subs: () => screens.amounts('subs'),
 
   pay() {
     const now = toMoney(s.pay);
-    const chip = (v) => press(`${v}$`, now !== null && Number(now) === Number(v) && s.cur === '$', () => { s.pay = v; s.cur = '$'; forward(); });
-    const cur = (c, name) => press(name, s.cur === c, () => { s.cur = c; draw(); }, 'tab');
+    const done = () => (toMoney(s.pay) === null ? complain('Оберіть або наберіть суму') : forward());
+    const chip = (v) => press(`${v}$`, now !== null && Number(now) === Number(v) && s.cur === '$', () => { s.pay = v; s.cur = '$'; done(); });
+    const cur = (c, name) => press(name, s.cur === c, () => { s.cur = c; draw(); }, '');
     return {
-      title: 'Яка оплата?', hint: 'Оберіть або наберіть суму',
-      body: [row(4, ...['15', '23', '30', '0'].map(chip)), tabs('Валюта', cur('$', 'Долари'), cur('₴', 'Гривні')), keypad(',')],
+      sub: 'Яка оплата?',
+      body: [h('div', { class: 'card' },
+        h('div', { class: 'show' }, h('div', {}, h('h2', {}, 'За все замовлення')), h('strong', {}, h('span', { class: 'caret' }, s.pay), ` ${s.cur}`)),
+        h('div', { class: 'seg', role: 'group', 'aria-label': 'Валюта' }, cur('$', 'Долари'), cur('₴', 'Гривні'))),
+      chips(4, ...['15', '23', '30', '0'].map(chip)), keypad()],
+      go: GO(at.back ? 'Готово' : 'Далі: перевірка', done, now !== null),
     };
   },
 
   extra() {
     const flag = (k, text) => press(text, s[k], () => { s[k] = !s[k]; draw(); }, 'chip word');
     return {
-      title: collect().order ? 'Усе готово' : 'Додатково', hint: !collect().order ? 'Не обов’язково' : watch().length ? `Зверніть увагу: ${watch().join(', ')}` : 'Перевірте все і надсилайте',
-      warn: Boolean(collect().order && watch().length),
-      body: [row(3, flag('priority', 'Пріоритет'), flag('archive', 'Архів'), flag('noBonus', 'Без доп')),
-        h('textarea', { id: 'comment', value: s.comment, maxLength: 1000, placeholder: 'Коментар, якщо потрібен', 'aria-label': 'Коментар', oninput: (e) => { s.comment = e.target.value; soft(); } })],
+      sub: 'Додатково',
+      body: [ask('Додатково', 'Усе необов’язкове'), chips(3, flag('priority', 'Пріоритет'), flag('archive', 'Архів'), flag('noBonus', 'Без доп')),
+        h('textarea', { id: 'comment', value: s.comment, maxLength: 1000, placeholder: 'Коментар', 'aria-label': 'Коментар', oninput: (e) => { s.comment = e.target.value; save(); } })],
+      go: GO('Готово', () => goTo({ k: 'check' })),
+    };
+  },
+
+  check() {
+    const c = collect();
+    const cell = (k, i) => {
+      const n = amount(k, i);
+      return h('button', { class: `cell ${n ? '' : 'zero'}`, 'aria-label': `${k === 'likes' ? 'Лайки' : 'Підписки'}, сторінка ${i + 1}`, on: () => goTo({ k, p: i, back: true }) },
+        n === null ? '?' : n === 0 ? 'без' : k === 'likes' ? short(n) : fmt(n));
+    };
+    const extra = [s.priority && 'пріоритет', s.archive && 'архів', s.noBonus && 'без доп', s.comment.trim() && 'коментар'].filter(Boolean).join(', ');
+    const odd = c.order ? watch() : [];
+    return {
+      sub: 'Натисніть число, щоб змінити',
+      body: [
+        h('div', { class: 'card sum' },
+          h('div', { class: 'r th' }, h('span', {}, 'Сторінка'), h('span', {}, 'Лайки'), h('span', {}, 'Підписки')),
+          ...cells().map((p, i) => h('div', { class: 'r' },
+            s.pages.length ? h('button', { class: 'nm', on: () => goTo({ k: 'page', i, f: 'posts', back: true }) }, many() && h('i', {}, String(i + 1)), h('span', {}, cleanLink(p.link) ? label(cleanLink(p.link)) : 'без посилання'))
+              : h('button', { class: 'nm', on: () => goTo({ k: 'page', i: 0, f: 'link' }) }, h('span', {}, 'Без сторінки')),
+            cell('likes', i), cell('subs', i))),
+          many() && h('div', { class: 'r tot' }, h('span', {}, 'Разом'), h('span', {}, short(sumOf('likes'))), h('span', {}, fmt(sumOf('subs'))))),
+        h('div', { class: 'pair', style: 'flex:none' },
+          h('button', { class: 'box', id: 'b-pay', on: () => goTo({ k: 'pay', back: true }) }, h('small', {}, 'Оплата'), h('b', {}, toMoney(s.pay) === null ? 'вписати' : `${s.pay}${s.cur}`)),
+          h('button', { class: 'box', id: 'b-extra', on: () => goTo({ k: 'extra' }) }, h('small', {}, 'Додатково'), h('b', { class: 't' }, extra || 'нічого'))),
+        odd.length ? h('p', { class: 'note' }, `Зверніть увагу: ${odd.join(', ')}`) : null,
+        h('div', { class: 'space' })],
+      go: !c.order ? GO(`Далі: ${NAMES[c.at.k] || 'виправити'}`, () => (c.at.k === 'check' ? complain(c.text) : goTo(c.at, c.text)))
+        : !inTelegram ? GO('Надіслати замовлення', () => complain('Щоб надіслати, відкрийте форму кнопкою в боті'), false)
+          : { text: 'Надіслати замовлення', cls: 'send', run: () => send(c.order) },
     };
   },
 };
+const NAMES = { client: 'клієнт', page: 'сторінки', likes: 'лайки', subs: 'підписки', pay: 'оплата' };
 
 // Нічого не забороняє, лише показує незвичне перед відправкою.
-const watch = () => [
-  !s.tgid.trim() && 'без ID',
-  !s.pages.length && 'без сторінки',
-  s.pages.some((p) => toInt(p.posts, false) === 0) && '0 постів',
-  s.pages.some((p) => seenAt(cleanLink(p.link))) && 'сторінка вже була',
-  toInt(s.likes, true) === 0 && 'без лайків',
-  subsTotal() === 0 && 'без підписок',
-  Number(toMoney(s.pay)) === 0 && 'без оплати',
-].filter(Boolean);
-const NEXT = { client: 'клієнт', page: 'сторінки', likes: 'лайки', subs: 'підписки', pay: 'оплата', extra: 'коментар' };
-function drawGo() {
-  const c = collect();
-  const here = !c.order && c.at.k === at.k && (at.k !== 'page' || c.at.i === at.i);
-  const paste = pasteStep();
-  $('go').className = paste ? 'act' : c.order ? '' : here ? 'wait' : 'act';
-  $('go').textContent = paste ? `Вставити ${paste.what}` : c.order ? 'Надіслати замовлення' : here ? 'Далі' : `Далі: ${NEXT[c.at.k]}`;
+const watch = () => {
+  const zero = (k) => cells().filter((_, i) => amount(k, i) === 0).length;
+  const lack = (k, name) => zero(k) === cells().length && `без ${name}`; // окремі «без» видно в самій таблиці
+  return [
+    !s.pages.length && 'без сторінки',
+    s.pages.some((p) => toInt(p.posts, false) === 0) && '0 постів',
+    s.pages.some((p) => seenAt(cleanLink(p.link))) && 'сторінка вже була',
+    lack('likes', 'лайків'), lack('subs', 'підписок'),
+    Number(toMoney(s.pay)) === 0 && 'без оплати',
+  ].filter(Boolean);
+};
+
+// ---------- шапка і кроки ----------
+// Кільце у формі «С» з логотипа: число сторінок, дуга росте, коли сторінки заповнені.
+function ring(total, ready) {
+  const arc = 2 * Math.PI * 30;
+  const part = total ? 0.8 * ready / total : 0;
+  const t = document.createElement('template');
+  t.innerHTML = `<svg viewBox="0 0 80 80" aria-hidden="true"><defs><linearGradient id="arc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b7bff"/><stop offset=".5" stop-color="#00b3ea"/><stop offset="1" stop-color="#22eeff"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+    <g transform="rotate(36 40 40)"><circle cx="40" cy="40" r="30" stroke="#2c425f" stroke-dasharray="${arc * 0.8} ${arc}"/>
+    <circle cx="40" cy="40" r="30" stroke="#22eeff" filter="url(#glow)" opacity="${part ? 0.9 : 0}" stroke-dasharray="${arc * part} ${arc}"/>
+    <circle cx="40" cy="40" r="30" stroke="url(#arc)" opacity="${part ? 1 : 0}" stroke-dasharray="${arc * part} ${arc}"/></g></svg>`;
+  return h('div', { class: 'ring' }, t.content.firstChild, h('span', {}, String(total)));
 }
-function drawAsk(p) {
-  const [title, hint] = $('ask').children;
-  title.textContent = p.title;
-  hint.textContent = !inTelegram && at.k === 'extra' ? 'Щоб надіслати, відкрийте форму кнопкою в боті' : problem || filled || p.hint || '';
-  hint.className = problem || (p.warn && !filled) ? 'bad' : '';
-  $('undo').hidden = !undo;
-  $('ask').classList.toggle('back', Boolean(undo));
+const STEPS = [['page', 'Сторінки'], ['likes', 'Лайки'], ['subs', 'Підписки'], ['pay', 'Оплата'], ['check', 'Готово']];
+$('nav').append(...STEPS.map(([k, name]) => {
+  const dot = h('span', { class: 'dot', 'aria-hidden': 'true' });
+  dot.innerHTML = '<i></i><svg viewBox="0 0 14 22"><rect x="4.500" width="5" height="6" rx="1.500"/><path d="M7 5c4 2 5.500 5 5 8.500s-2.500 6-5 8.500c-2.500-2.500-4.500-5-5-8.500S3 7 7 5z"/></svg>';
+  return h('button', { 'data-k': k, on: () => {
+    if (k === 'page') {
+      const miss = s.pages.findIndex((p) => !pageReady(p));
+      goTo({ k: 'page', i: Math.max(0, miss), f: 'posts' });
+    } else goTo({ k, p: k === 'likes' || k === 'subs' ? 'all' : undefined });
+  } }, dot, name);
+}));
+function drawHead(sub) {
+  const n = s.pages.length;
+  $('head').replaceChildren(...[
+    n ? ring(n, s.pages.filter(pageReady).length) : h('img', { src: LOGO, alt: '' }),
+    h('button', { id: 'who', 'aria-label': 'Клієнт', on: () => goTo({ k: 'client', back: at.k === 'check' }) }, h('b', {}, clientName() || 'Co_Workers'), h('span', {}, sub)),
+    at.k === 'page' && n > 0 && s.pages[at.i].link.trim() ? h('button', { class: 'pill', id: 'more', 'aria-label': 'Додати сторінку', on: () => goTo({ k: 'page', i: n, f: 'link' }) }, 'Додати') : null,
+  ].filter(Boolean));
+  const c = collect();
+  const ok = (k) => cells().every((_, i) => amount(k, i) !== null);
+  const done = { page: n ? s.pages.every(pageReady) : s.noPages, likes: ok('likes'), subs: ok('subs'), pay: s.pay && toMoney(s.pay) !== null, check: Boolean(c.order) };
+  const here = at.k === 'extra' ? 'check' : at.k === 'browser' ? 'page' : at.k;
+  for (const b of $('nav').querySelectorAll('button')) {
+    b.classList.toggle('done', Boolean(done[b.dataset.k]));
+    if (b.dataset.k === here) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+  }
+  $('nav').hidden = !holidays && at.k === 'client' && !s.client.trim(); // гірлянда висить на всіх екранах
+  glow(performance.now());
 }
 
-let shown = null;
+// ---------- малювання ----------
 const save = () => { s.at = Date.now(); store.set('draft', s); };
 const started = () => Boolean(s.client.trim() || s.tgid.trim() || s.pages.length || s.likes || s.subs || s.pay || s.comment.trim());
+let shown = null;
+let action = null;
+function drawFoot(p) {
+  action = p.go.run;
+  $('go').className = p.go.cls;
+  $('go').textContent = p.go.text;
+  $('side').hidden = !p.side;
+  if (p.side) { $('side').textContent = p.side.text; $('side').onclick = p.side.run; }
+  $('toast').hidden = !toast;
+  if (toast) {
+    $('toast').className = toast.bad ? 'bad' : '';
+    $('toast').firstElementChild.textContent = toast.text;
+    $('undo').hidden = !undo;
+  }
+}
 function draw() {
   save();
-  drawTicket();
-  const p = panels[at.k]();
-  drawAsk(p);
-  $('body').replaceChildren(...p.body.filter(Boolean));
-  drawGo();
-  showActive();
+  const p = screens[at.k]();
+  drawHead(p.sub);
+  const table = shown && shown.k === 'check' && at.k === 'check' && $('main').querySelector('.sum');
+  const top = table ? table.scrollTop : 0;
+  $('main').replaceChildren(...p.body.filter(Boolean));
+  drawFoot(p);
+  const on = $('main').querySelector('.tiles [aria-current=true]');
+  if (on) on.scrollIntoView({ block: 'nearest' });
+  if (top) $('main').querySelector('.sum').scrollTop = top;
   // поле відкриваємо одразу, лише коли людина сама туди перейшла
-  if (shown && !same(shown, at) && at.k === 'page' && at.f === 'link') $('link').focus();
+  if (shown && !same(shown, at) && at.k === 'page' && at.f === 'link' && !canPaste()) $('link').focus();
   shown = { ...at };
 }
 // Під час набору тексту поле не перемальовуємо, інакше злетить курсор.
 function soft() {
-  problem = '';
+  toast = null;
   save();
-  drawTicket();
-  drawAsk(panels[at.k]());
-  drawGo();
-  showActive();
+  const p = screens[at.k]();
+  drawHead(p.sub);
+  drawFoot(p);
 }
-
-$('undo').onclick = restorePage;
 function restore() {
   s = Object.assign(blank(), last, { from: '', bot: null });
   last = null;
+  upgrade();
   forward();
 }
+$('undo').onclick = () => { const f = undo; if (f) f(); };
 
 // ---------- головна кнопка ----------
 const haptic = (kind) => { if (inTelegram && tg.HapticFeedback) { if (kind) tg.HapticFeedback.notificationOccurred(kind); else tg.HapticFeedback.selectionChanged(); } };
@@ -950,29 +1070,16 @@ let sending = false;
 let pressed = 0;
 $('go').onclick = () => {
   if (sending) return;
-  const again = Date.now() - pressed < 450; // подвійне натискання не має відправити неперевірене
+  const again = Date.now() - pressed < 450; // подвійне натискання не має пропустити крок або відправити неперевірене
   pressed = Date.now();
-  const paste = pasteStep();
-  if (paste) return again ? undefined : pasteNow(paste);
-  // «Далі» на порожній сторінці просто пропускає її, якщо інші вже є
-  if (at.k === 'page' && s.pages.length > 1 && !s.pages[at.i].link.trim()) {
-    s.pages.splice(at.i, 1);
-    return forward();
-  }
-  const c = collect();
-  if (!c.order) {
-    const stay = same(c.at, at) || (at.k === 'client' && c.at.k === 'client');
-    return stay ? (again ? undefined : complain(c.text)) : goTo(c.at);
-  }
-  if (again) return;
-  if (!inTelegram) return goTo({ k: 'extra' });
-
+  if (!again) action();
+};
+function send(order) {
   sending = true;
   if (s.from) store.set('used', [...(store.get('used') || []), s.from].slice(-50));
   store.set('last', s);
-  store.set('combos', [...(store.get('combos') || []), { l: s.likes, s: s.subs, e: s.each, p: s.pay, c: s.cur, n: s.pages.length }].slice(-60));
   store.set('draft', null);
-  for (const p of c.order.pages) sentPages[pageName(p.link)] = Date.now();
+  for (const p of order.pages) sentPages[pageName(p.link)] = Date.now();
   for (const [page, t] of Object.entries(sentPages)) if (Date.now() - t > 7 * 86400000) delete sentPages[page];
   store.set('sentPages', sentPages);
 
@@ -980,9 +1087,8 @@ $('go').onclick = () => {
   $('cheer').replaceChildren(h('b', {}, 'Замовлення надіслано'), ...(holidays ? [h('span', {}, `З Новим ${newYear} роком!`)] : []));
   document.body.classList.add('sent');
   sky.burst();
-  setTimeout(() => tg.sendData(JSON.stringify(c.order)), calm ? 0 : 550); // Telegram сам закриє форму
-};
-
+  setTimeout(() => tg.sendData(JSON.stringify(order)), calm ? 0 : 550); // Telegram сам закриє форму
+}
 document.addEventListener('click', (e) => {
   const button = e.target.closest('button');
   if (button && button.id !== 'go') { pressed = 0; haptic(); }
@@ -995,12 +1101,10 @@ document.addEventListener('paste', (e) => {
   if (!text) return;
   if (/onlyfans\.com/i.test(text) && s.client.trim()) {
     const n = addPages(text);
-    forward();
-    filled = n ? `Додав ${n} ${pagesWord(n)}` : 'Такі посилання вже є в замовленні';
-    draw();
+    if (n) forward(`Додав ${n} ${pagesWord(n)}`); else complain('Такі посилання вже є в замовленні');
   } else if (at.k === 'client' || /^@|t\.me\//i.test(text)) {
     if (!absorb(text)) complain('Це не схоже на нік або ID');
-  } else if (at.k === 'page' && at.f === 'link') complain('Тут немає посилання onlyfans.com');
+  } else if (at.k === 'page' && at.f === 'link' && !takeId(text)) complain('Тут немає посилання onlyfans.com');
 });
 // звичайна клавіатура на комп'ютері
 document.addEventListener('keydown', (e) => {
@@ -1008,14 +1112,12 @@ document.addEventListener('keydown', (e) => {
   const typing = /^(INPUT|TEXTAREA)$/.test(e.target.tagName);
   if (e.key !== 'Enter') pressed = 0;
   else if (e.repeat) return;
-  if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA' && e.target.tagName !== 'BUTTON') {
+  if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA' && (e.target.tagName !== 'BUTTON' || e.target.closest('.keys'))) {
     e.preventDefault();
-    if (e.target.id === 'client' && s.client.trim() && !s.tgid.trim()) $('tgid').focus();
-    else if (e.target.id === 'tgid' && s.client.trim() && !s.tgid.trim()) forward();
-    else $('go').click();
+    $('go').click();
     return;
   }
-  if (typing || !current()) return;
+  if (typing || !active()) return;
   if (/^\d$/.test(e.key)) type(e.key);
   else if (e.key === 'Backspace') type('back');
   else if (/^[кk]$/i.test(e.key)) type('к');
@@ -1024,13 +1126,13 @@ document.addEventListener('keydown', (e) => {
   e.preventDefault();
 });
 
-// ---------- екран: пульт завжди над клавіатурою ----------
+// ---------- екран: кнопка завжди над клавіатурою ----------
 function fit() {
   const v = window.visualViewport;
   document.documentElement.style.setProperty('--h', `${Math.round(v ? v.height : innerHeight)}px`);
   if (v && v.offsetTop) window.scrollTo(0, 0);
 }
-if (window.visualViewport) visualViewport.addEventListener('resize', () => { fit(); showActive(); });
+if (window.visualViewport) visualViewport.addEventListener('resize', fit);
 window.addEventListener('resize', fit);
 fit();
 
@@ -1041,39 +1143,46 @@ if (inTelegram) {
   if (has('6.9')) tg.setHeaderColor('#0a2459');
   if (has('6.1')) tg.setBackgroundColor('#0a2459');
   if (has('7.10')) tg.setBottomBarColor('#020f3a');
-  if (has('7.7')) tg.disableVerticalSwipes(); // прокрутка квитка не закриє форму
+  if (has('7.7')) tg.disableVerticalSwipes(); // прокрутка списку не закриє форму
 }
-// Замовлення з переписки. Якщо його вже почали правити, правки лишаються; надіслане вдруге не відкриється.
+
+// Чернетка з попередньої версії форми: спільні лайки й підписки переходять до сторінок.
+function upgrade() {
+  s.pages = s.pages.filter((p) => p.link.trim()).map((p) => ({ ...newPage(), ...p }));
+  if (s.pages.length && (s.likes || s.subs)) spread();
+}
+// Замовлення, зібране ботом у чаті. Якщо його вже почали правити, правки лишаються; надіслане вдруге не відкриється.
 function openFromBot(code) {
   let d;
   try { d = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0)))); } catch (e) { return false; }
   if ((store.get('used') || []).includes(d.n)) {
     s = blank();
-    goTo({ k: 'client' });
-    filled = 'Те замовлення вже надіслано. Можна почати нове';
-    draw();
+    goTo({ k: 'client' }, 'Те замовлення вже надіслано. Можна почати нове');
     return true;
   }
   // У чат дослали ще щось: беремо лише нове, а виправлене у формі не чіпаємо.
   const was = s.from === d.n && s.bot ? s.bot : null;
   if (!was) s = Object.assign(blank(), { from: d.n });
   const old = was || {};
-  const fresh = (k) => d[k] && d[k] !== old[k];
-  if (fresh('c')) s.client = d.c;
-  if (fresh('i')) s.tgid = d.i;
-  if (fresh('l')) s.likes = d.l;
-  if (fresh('s')) { s.subs = d.s; s.each = Boolean(d.e); }
-  if (fresh('p')) { s.pay = d.p.slice(0, -1); s.cur = d.p.slice(-1); }
+  const news = (k) => d[k] && JSON.stringify(d[k]) !== JSON.stringify(old[k]);
+  if (news('c')) s.client = d.c;
+  if (news('i')) s.tgid = d.i;
   addPages((d.u || []).filter((l) => !(old.u || []).includes(l)).join('\n'));
+  if (news('l')) s.likes = d.l;
+  if (news('s')) { s.subs = d.s; s.each = Boolean(d.e); }
+  spread();
+  if (news('p')) { s.pay = d.p.slice(0, -1); s.cur = d.p.slice(-1); }
+  // пости, тип і старт, надіслані в чат: "30 0 1000, 45 1 0"
+  if (news('q')) d.q.forEach(([posts, kind, start], i) => {
+    const p = s.pages.find((x) => cleanLink(x.link) === d.u[i]);
+    if (p) Object.assign(p, { posts: String(posts), type: kind === 1 ? 1 : 0, start: String(start || '') });
+  });
   s.bot = d;
-  forward();
-  if (was) return true;
-  filled = s.client ? '' : 'Дані з чату вже тут. Додайте клієнта';
-  draw();
+  forward(s.client ? null : 'Дані з чату вже тут. Додайте клієнта');
   return true;
 }
+upgrade();
 if (!(window.orderFromBot && openFromBot(window.orderFromBot))) {
-  s.pages = s.pages.filter((p) => p.link.trim());
   if (s.client || s.pages.length) forward(); else draw();
 }
 </script>
